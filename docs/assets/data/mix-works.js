@@ -1,6 +1,6 @@
 // 自動生成ファイル（scripts/update-mix-works.mjs）。手動編集しないでください。
 window.MIX_WORKS = {
-  "updatedAt": "2026-12-08T05:58:12.196Z",
+  "updatedAt": "2026-12-09T03:13:50.331Z",
   "playlistId": "PLBazqsiSyyIzC6DXES-f0s0yifo024Qll",
   "total": 568,
   "recent": [
@@ -8,14 +8,14 @@ window.MIX_WORKS = {
       "id": "GsE574Dhreg",
       "title": "ハネムンウォー/Chinozo (cover) - 碧芽かぶ × caRamel#",
       "channel": "碧芽かぶ / kabrary official",
-      "views": 59,
+      "views": 60,
       "published": "2026-12-06"
     },
     {
       "id": "y8Bh9s1jwBU",
       "title": "クウフク / caRamel# × 晴乃なぎ【歌ってみた】",
       "channel": "Nagi Ch. 晴乃なぎ",
-      "views": 85,
+      "views": 88,
       "published": "2026-11-30"
     },
     {
@@ -36,21 +36,21 @@ window.MIX_WORKS = {
       "id": "QL5UbBxwA9U",
       "title": "Happy Halloween Rap ver.",
       "channel": "りゅうが",
-      "views": 838,
+      "views": 842,
       "published": "2026-11-01"
     },
     {
       "id": "es6Uq9pqImo",
       "title": "【にじさんじ】DOGLAND / VACHSS【歌って踊ってみた / すきゃんどーる】",
       "channel": "【公式】すきゃんどーるchannel",
-      "views": 9901,
+      "views": 9923,
       "published": "2026-10-31"
     },
     {
       "id": "euZKJ_2z2wA",
       "title": "Tell Your World / 晴乃なぎ【歌ってみた】",
       "channel": "Nagi Ch. 晴乃なぎ",
-      "views": 310,
+      "views": 312,
       "published": "2026-10-25"
     },
     {
