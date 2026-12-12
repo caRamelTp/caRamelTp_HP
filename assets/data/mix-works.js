@@ -1,22 +1,43 @@
 // 自動生成ファイル（scripts/update-mix-works.mjs）。手動編集しないでください。
 window.MIX_WORKS = {
-  "updatedAt": "2026-12-11T08:52:59.608Z",
+  "updatedAt": "2026-12-12T09:12:22.229Z",
   "playlistId": "PLBazqsiSyyIzC6DXES-f0s0yifo024Qll",
-  "total": 569,
+  "total": 585,
   "recent": [
+    {
+      "id": "weI-eGHgTJ0",
+      "title": "VAMPY（ワンコーラス）　歌ってみた／望月える",
+      "channel": "望月える",
+      "views": 24,
+      "published": null
+    },
     {
       "id": "LAbR8atoVno",
       "title": "ツキミソウ / 晴乃なぎ【歌ってみた】",
       "channel": "Nagi Ch. 晴乃なぎ",
-      "views": 132,
+      "views": 139,
+      "published": null
+    },
+    {
+      "id": "N1sfBhxuaE4",
+      "title": "サントフォリ",
+      "channel": "diabell - Topic",
+      "views": 170,
       "published": null
     },
     {
       "id": "GsE574Dhreg",
       "title": "ハネムンウォー/Chinozo (cover) - 碧芽かぶ × caRamel#",
       "channel": "碧芽かぶ / kabrary official",
-      "views": 64,
+      "views": 66,
       "published": "2026-12-06"
+    },
+    {
+      "id": "_b4ErAHGo0Y",
+      "title": "ステラドールズ",
+      "channel": "scandoll - Topic",
+      "views": 436,
+      "published": null
     },
     {
       "id": "y8Bh9s1jwBU",
@@ -26,39 +47,18 @@ window.MIX_WORKS = {
       "published": "2026-11-30"
     },
     {
-      "id": "_pO3KkofMJA",
-      "title": "ジェヘナ / 晴乃なぎ【歌ってみた】",
-      "channel": "Nagi Ch. 晴乃なぎ",
-      "views": 111,
-      "published": "2026-11-09"
+      "id": "UQgjpwA1RnY",
+      "title": "エテル二タス",
+      "channel": "diabell - Topic",
+      "views": 524,
+      "published": null
     },
     {
-      "id": "pOfXbezZOh4",
-      "title": "最果てのカルマ / 人夢木瞬",
-      "channel": "人夢木 瞬 / Hakanagi Shun",
-      "views": 99,
-      "published": "2026-11-02"
-    },
-    {
-      "id": "QL5UbBxwA9U",
-      "title": "Happy Halloween Rap ver.",
-      "channel": "りゅうが",
-      "views": 843,
-      "published": "2026-11-01"
-    },
-    {
-      "id": "es6Uq9pqImo",
-      "title": "【にじさんじ】DOGLAND / VACHSS【歌って踊ってみた / すきゃんどーる】",
-      "channel": "【公式】すきゃんどーるchannel",
-      "views": 9976,
-      "published": "2026-10-31"
-    },
-    {
-      "id": "euZKJ_2z2wA",
-      "title": "Tell Your World / 晴乃なぎ【歌ってみた】",
-      "channel": "Nagi Ch. 晴乃なぎ",
-      "views": 314,
-      "published": "2026-10-25"
+      "id": "0CeBragh-9Q",
+      "title": "最果てのカルマ",
+      "channel": "Shun Hakanagi - Topic",
+      "views": 5,
+      "published": null
     }
   ],
   "popular": [
