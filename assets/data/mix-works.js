@@ -1,6 +1,6 @@
 // 自動生成ファイル（scripts/update-mix-works.mjs）。手動編集しないでください。
 window.MIX_WORKS = {
-  "updatedAt": "2026-12-13T07:19:14.974Z",
+  "updatedAt": "2026-12-14T07:23:11.611Z",
   "playlistId": "PLBazqsiSyyIzC6DXES-f0s0yifo024Qll",
   "total": 585,
   "recent": [
@@ -8,21 +8,21 @@ window.MIX_WORKS = {
       "id": "weI-eGHgTJ0",
       "title": "VAMPY（ワンコーラス）　歌ってみた／望月える",
       "channel": "望月える",
-      "views": 36,
+      "views": 47,
       "published": null
     },
     {
       "id": "LAbR8atoVno",
       "title": "ツキミソウ / 晴乃なぎ【歌ってみた】",
       "channel": "Nagi Ch. 晴乃なぎ",
-      "views": 146,
+      "views": 153,
       "published": null
     },
     {
       "id": "N1sfBhxuaE4",
       "title": "サントフォリ",
       "channel": "diabell - Topic",
-      "views": 210,
+      "views": 247,
       "published": null
     },
     {
@@ -36,21 +36,21 @@ window.MIX_WORKS = {
       "id": "_b4ErAHGo0Y",
       "title": "ステラドールズ",
       "channel": "scandoll - Topic",
-      "views": 445,
+      "views": 466,
       "published": null
     },
     {
       "id": "y8Bh9s1jwBU",
       "title": "クウフク / caRamel# × 晴乃なぎ【歌ってみた】",
       "channel": "Nagi Ch. 晴乃なぎ",
-      "views": 89,
+      "views": 90,
       "published": "2026-11-30"
     },
     {
       "id": "UQgjpwA1RnY",
       "title": "エテル二タス",
       "channel": "diabell - Topic",
-      "views": 547,
+      "views": 566,
       "published": null
     },
     {
