@@ -96,6 +96,39 @@ function sanitizeId(id = '') {
     return String(id).replace(/[^a-zA-Z0-9_-]/g, '');
 }
 
+function normalizeCaptionForDedup(caption = '') {
+    return String(caption)
+        .replace(/[\u200B-\u200F\u2060-\u206F\uFEFF]/g, '') // Instagram 改行用の不可視文字を除去
+        .replace(/^\.+/, '')                                 // 先頭のドット . を除去
+        .replace(/\s+/g, '')                                 // 改行・空白の差を吸収
+        .trim();
+}
+
+function filterDuplicateReels(items) {
+    const photoCaptions = new Set();
+    for (const item of items) {
+        if (item.mediaType === 'VIDEO') continue;
+        const norm = normalizeCaptionForDedup(item.caption);
+        if (norm) photoCaptions.add(norm);
+    }
+
+    let skipped = 0;
+    const filtered = items.filter((item) => {
+        if (item.mediaType !== 'VIDEO') return true;
+        const norm = normalizeCaptionForDedup(item.caption);
+        if (norm && photoCaptions.has(norm)) {
+            skipped++;
+            return false;
+        }
+        return true;
+    });
+
+    if (skipped > 0) {
+        console.log(`Excluded ${skipped} duplicate reel(s) matching photo captions.`);
+    }
+    return filtered;
+}
+
 function extFromContentType(ct = '') {
     const type = ct.split(';')[0].trim().toLowerCase();
     if (type === 'image/png') return '.png';
@@ -334,7 +367,8 @@ async function fetchFromGraphApi(token) {
 
     console.log(`Graph API mode: ${isIgLoginToken ? 'Instagram Login' : 'Facebook / System User'} (${userPath})`);
     const username = await fetchProfile(token, apiBase, userPath);
-    const fetchLimit = KEEP > 0 ? KEEP + 10 : 0;
+    // 重複リール除外後でも KEEP 件を満たせるよう余裕を持って取得
+    const fetchLimit = KEEP > 0 ? KEEP * 2 + 10 : 0;
     const rawItems = await fetchMediaList(token, apiBase, userPath, fetchLimit);
     const items = rawItems.map(item => ({
         id: item.id,
@@ -451,8 +485,9 @@ async function main() {
         source = await fetchFromGraphApi(token);
     }
 
-    const { username, items: rawItems } = source;
-    console.log(`Fetched ${rawItems.length} raw items from @${username}`);
+    const { username, items: fetchedItems } = source;
+    console.log(`Fetched ${fetchedItems.length} raw items from @${username}`);
+    const rawItems = filterDuplicateReels(fetchedItems);
 
     const posts = [];
     const keepFiles = new Set();

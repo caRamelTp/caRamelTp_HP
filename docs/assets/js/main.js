@@ -202,6 +202,16 @@ function safeHttpUrl(url, fallback) {
     return typeof url === 'string' && /^https?:\/\//i.test(url) ? url : fallback;
 }
 
+function formatCardCaption(caption = '') {
+    const lines = String(caption)
+        .replace(/[\u200B-\u200F\u2060-\u206F\uFEFF]/g, '')
+        .split(/\r?\n/)
+        .map(l => l.replace(/^\.+/, '').trim())
+        .filter(l => l && !/^[─━\-_=]+$/.test(l) && !/^#/.test(l));
+    if (!lines.length) return '';
+    return lines.length >= 2 ? `${lines[0]} — ${lines[1]}` : lines[0];
+}
+
 function initInstagramPhotos() {
     const track = document.getElementById('ig-carousel');
     const wrap = document.getElementById('ig-carousel-wrap');
@@ -227,7 +237,7 @@ function initInstagramPhotos() {
     // カード描画
     track.innerHTML = posts.map((post, idx) => {
         const images = Array.isArray(post.images) && post.images.length ? post.images : [post.image];
-        const firstLine = (post.caption || '').split(/\r?\n/).find(l => l.trim()) || '';
+        const firstLine = formatCardCaption(post.caption);
         const dateStr = formatDate(post.date);
         const altText = firstLine
             ? firstLine.slice(0, 60)
