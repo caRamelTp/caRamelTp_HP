@@ -35,14 +35,21 @@ jobs:
       - name: Check required secret
         id: check
         env:
-          HAS_BEHOLD: ${{ secrets.BEHOLD_FEED_URL != '' }}
-          HAS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN != '' }}
+          BEHOLD_FEED_URL: ${{ secrets.BEHOLD_FEED_URL }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          GH_SECRETS_PAT: ${{ secrets.GH_SECRETS_PAT }}
         run: |
-          if [ "$HAS_BEHOLD" != "true" ] && [ "$HAS_TOKEN" != "true" ]; then
+          if [ -z "$BEHOLD_FEED_URL" ] && [ -z "$IG_ACCESS_TOKEN" ]; then
             echo "::notice::Secret BEHOLD_FEED_URL（または IG_ACCESS_TOKEN）が未設定のためスキップしました。設定手順は scripts/INSTAGRAM_SETUP.md を参照してください。"
             echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "should_refresh=false" >> "$GITHUB_OUTPUT"
           else
             echo "skip=false" >> "$GITHUB_OUTPUT"
+            if [ -z "$BEHOLD_FEED_URL" ] && [ -n "$IG_ACCESS_TOKEN" ] && [ -n "$GH_SECRETS_PAT" ]; then
+              echo "should_refresh=true" >> "$GITHUB_OUTPUT"
+            else
+              echo "should_refresh=false" >> "$GITHUB_OUTPUT"
+            fi
           fi
 
       - uses: actions/checkout@v4
@@ -54,7 +61,7 @@ jobs:
           node-version: 20
 
       - name: Refresh access token if needed (Graph API only)
-        if: steps.check.outputs.skip != 'true' && secrets.BEHOLD_FEED_URL == '' && secrets.IG_ACCESS_TOKEN != '' && secrets.GH_SECRETS_PAT != ''
+        if: steps.check.outputs.should_refresh == 'true'
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           GH_TOKEN: ${{ secrets.GH_SECRETS_PAT }}
