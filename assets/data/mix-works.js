@@ -1,28 +1,42 @@
 // 自動生成ファイル（scripts/update-mix-works.mjs）。手動編集しないでください。
 window.MIX_WORKS = {
-  "updatedAt": "2026-12-14T07:23:11.611Z",
+  "updatedAt": "2026-12-15T13:42:11.073Z",
   "playlistId": "PLBazqsiSyyIzC6DXES-f0s0yifo024Qll",
-  "total": 585,
+  "total": 587,
   "recent": [
+    {
+      "id": "j2aayEjjtxo",
+      "title": "【歌ってみた】愛言葉Ⅲ【あいうえおと×猫丸らいな／プリズムドール】",
+      "channel": "Oto Ch. あいうえおと",
+      "views": 250,
+      "published": null
+    },
+    {
+      "id": "PVKq7H5f788",
+      "title": "【甘く歌ってみた】ハローディストピア【けん×caRamel# - キャラメル】",
+      "channel": "caRamel#",
+      "views": 11,
+      "published": null
+    },
     {
       "id": "weI-eGHgTJ0",
       "title": "VAMPY（ワンコーラス）　歌ってみた／望月える",
       "channel": "望月える",
-      "views": 47,
+      "views": 57,
       "published": null
     },
     {
       "id": "LAbR8atoVno",
       "title": "ツキミソウ / 晴乃なぎ【歌ってみた】",
       "channel": "Nagi Ch. 晴乃なぎ",
-      "views": 153,
+      "views": 163,
       "published": null
     },
     {
       "id": "N1sfBhxuaE4",
       "title": "サントフォリ",
       "channel": "diabell - Topic",
-      "views": 247,
+      "views": 279,
       "published": null
     },
     {
@@ -36,28 +50,14 @@ window.MIX_WORKS = {
       "id": "_b4ErAHGo0Y",
       "title": "ステラドールズ",
       "channel": "scandoll - Topic",
-      "views": 466,
+      "views": 488,
       "published": null
-    },
-    {
-      "id": "y8Bh9s1jwBU",
-      "title": "クウフク / caRamel# × 晴乃なぎ【歌ってみた】",
-      "channel": "Nagi Ch. 晴乃なぎ",
-      "views": 90,
-      "published": "2026-11-30"
     },
     {
       "id": "UQgjpwA1RnY",
       "title": "エテル二タス",
       "channel": "diabell - Topic",
-      "views": 566,
-      "published": null
-    },
-    {
-      "id": "0CeBragh-9Q",
-      "title": "最果てのカルマ",
-      "channel": "Shun Hakanagi - Topic",
-      "views": 5,
+      "views": 606,
       "published": null
     }
   ],
