@@ -1,0 +1,132 @@
+# Instagram の最新投稿を自動取得して Photo 欄へ反映するワークフロー
+# - Behold.so JSON Feed または Instagram 公式 API から最新投稿と画像を取得し、
+#   assets/data/instagram-photos.js / assets/images/instagram/（および docs/ 側）を更新します。
+# - リポジトリ Secrets（どちらかを設定）:
+#     BEHOLD_FEED_URL (おすすめ): Behold.so の JSON Feed URL（Facebook不要・トークン更新不要）
+#     IG_ACCESS_TOKEN (代替)    : Instagram 公式 API の長期アクセストークン
+#     GH_SECRETS_PAT  (任意)    : 公式 API 利用時に約30日ごとトークンを自動更新する PAT
+name: Update Instagram Photos
+
+on:
+  schedule:
+    - cron: '0 */6 * * *' # 6時間おき（JST 03:00 / 09:00 / 15:00 / 21:00）
+  workflow_dispatch:
+    inputs:
+      force_images:
+        description: '保存済みの画像もすべて再ダウンロードする'
+        type: boolean
+        default: false
+      force_refresh_token:
+        description: '（公式API利用時のみ）経過日数に関係なくトークンをリフレッシュする'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-instagram-photos
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check required secret
+        id: check
+        env:
+          HAS_BEHOLD: ${{ secrets.BEHOLD_FEED_URL != '' }}
+          HAS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN != '' }}
+        run: |
+          if [ "$HAS_BEHOLD" != "true" ] && [ "$HAS_TOKEN" != "true" ]; then
+            echo "::notice::Secret BEHOLD_FEED_URL（または IG_ACCESS_TOKEN）が未設定のためスキップしました。設定手順は scripts/INSTAGRAM_SETUP.md を参照してください。"
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.check.outputs.skip != 'true'
+
+      - uses: actions/setup-node@v4
+        if: steps.check.outputs.skip != 'true'
+        with:
+          node-version: 20
+
+      - name: Refresh access token if needed (Graph API only)
+        if: steps.check.outputs.skip != 'true' && secrets.BEHOLD_FEED_URL == '' && secrets.IG_ACCESS_TOKEN != '' && secrets.GH_SECRETS_PAT != ''
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          GH_TOKEN: ${{ secrets.GH_SECRETS_PAT }}
+          FORCE_REFRESH: ${{ inputs.force_refresh_token || false }}
+        run: |
+          TOKEN_FILE="$RUNNER_TEMP/ig_new_token"
+          META_FILE="$RUNNER_TEMP/ig_token_meta.json"
+          rm -f "$TOKEN_FILE" "$META_FILE"
+
+          ARGS=(--refresh-check "--token-out=$TOKEN_FILE" "--meta-out=$META_FILE")
+          if [ "$FORCE_REFRESH" = "true" ]; then
+            ARGS+=(--force-refresh)
+          fi
+
+          node scripts/update-instagram.mjs "${ARGS[@]}"
+
+          if [ -s "$TOKEN_FILE" ]; then
+            NEW_TOKEN="$(cat "$TOKEN_FILE")"
+            echo "::add-mask::$NEW_TOKEN"
+            gh secret set IG_ACCESS_TOKEN --repo "${{ github.repository }}" < "$TOKEN_FILE"
+            node scripts/update-instagram.mjs --mark-refreshed "--meta-in=$META_FILE"
+            {
+              echo "ACTIVE_IG_TOKEN<<EOF_IG_TOKEN"
+              echo "$NEW_TOKEN"
+              echo "EOF_IG_TOKEN"
+            } >> "$GITHUB_ENV"
+            echo "Updated IG_ACCESS_TOKEN secret successfully."
+          fi
+
+          rm -f "$TOKEN_FILE" "$META_FILE"
+
+      - name: Fetch Instagram photos
+        if: steps.check.outputs.skip != 'true'
+        env:
+          BEHOLD_FEED_URL: ${{ secrets.BEHOLD_FEED_URL }}
+          IG_ACCESS_TOKEN: ${{ env.ACTIVE_IG_TOKEN || secrets.IG_ACCESS_TOKEN }}
+          FORCE_IMAGES: ${{ inputs.force_images || false }}
+        run: |
+          if [ "$FORCE_IMAGES" = "true" ]; then
+            node scripts/update-instagram.mjs --force
+          else
+            node scripts/update-instagram.mjs
+          fi
+
+      - name: Commit if changed
+        if: steps.check.outputs.skip != 'true'
+        run: |
+          mkdir -p assets/images/instagram docs/assets/images/instagram
+
+          DATA_CHANGED=false
+          if ! git diff --quiet -I '"updatedAt"' -- assets/data/instagram-photos.js docs/assets/data/instagram-photos.js; then
+            DATA_CHANGED=true
+          fi
+
+          STATE_CHANGED=false
+          if ! git diff --quiet -- scripts/instagram-state.json; then
+            STATE_CHANGED=true
+          fi
+
+          IMAGES_CHANGED=false
+          if [ -n "$(git status --porcelain -- assets/images/instagram docs/assets/images/instagram)" ]; then
+            IMAGES_CHANGED=true
+          fi
+
+          if [ "$DATA_CHANGED" = "false" ] && [ "$STATE_CHANGED" = "false" ] && [ "$IMAGES_CHANGED" = "false" ]; then
+            echo "No meaningful changes"
+            git checkout -- assets/data/instagram-photos.js docs/assets/data/instagram-photos.js
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -- assets/data/instagram-photos.js docs/assets/data/instagram-photos.js assets/images/instagram docs/assets/images/instagram scripts/instagram-state.json
+          git commit -m "chore: update instagram photos"
+          git push

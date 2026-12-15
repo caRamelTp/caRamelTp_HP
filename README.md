@@ -42,6 +42,11 @@ caRamel_HP/
 - 自動更新: `.github/workflows/update-mix-works.yml` が毎日 03:00 JST に実行
 - 任意: リポジトリの Secrets に `YT_API_KEY`（YouTube Data API v3）を登録すると、より正確に取得できます
 
+### Photo Works（Instagram 自動反映）の更新
+- データ / 画像: `assets/data/instagram-photos.js`・`assets/images/instagram/`（自動生成、ルートと `docs/` の両方に同期）
+- 自動更新: `.github/workflows/update-instagram.yml` が 6 時間おきに実行（手動実行も可）
+- 初期設定手順: `scripts/INSTAGRAM_SETUP.md` を参照（Behold.so の JSON URL をリポジトリ Secrets に `BEHOLD_FEED_URL` として登録すると自動反映が開始されます。Instagram 公式 API の `IG_ACCESS_TOKEN` にも対応）
+
 ### 料金・過去のご依頼者様の編集
 `index.html` の `<section id="price">` / `<div class="clients">` 内を編集
 

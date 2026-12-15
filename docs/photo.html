@@ -176,11 +176,42 @@
     </section>
 
     <!-- Instagram セクション -->
-    <section class="section">
+    <section class="section ig-section" id="photo-works">
         <div class="container">
-            <div class="instagram-embed fade-in">
-                <p style="color: var(--color-text-light); margin-bottom: 2rem;">写真作品を中心に投稿しています。</p>
+            <div class="ig-header">
+                <div>
+                    <span class="section-label">Instagram</span>
+                    <h2 class="section-title">Photo Works</h2>
+                    <p class="section-desc">ライブ撮影やポートレートなどの写真作品を <a href="https://www.instagram.com/carameltp_cam/" target="_blank" rel="noopener noreferrer" class="text-link">@carameltp_cam</a> に投稿しています。</p>
+                </div>
+                <div class="ig-controls" id="ig-controls" hidden>
+                    <span class="ig-counter" id="ig-counter" aria-live="polite"></span>
+                    <div class="ig-nav">
+                        <button type="button" class="ig-nav-btn" id="ig-prev" aria-label="前の写真へ">
+                            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <polyline points="15 18 9 12 15 6" />
+                            </svg>
+                        </button>
+                        <button type="button" class="ig-nav-btn" id="ig-next" aria-label="次の写真へ">
+                            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <polyline points="9 18 15 12 9 6" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
 
+            <!-- 横スクロール／カルーセル（assets/js/main.js が assets/data/instagram-photos.js から描画） -->
+            <div class="ig-carousel-wrap" id="ig-carousel-wrap" hidden>
+                <div class="ig-carousel" id="ig-carousel" role="region" aria-label="Instagram 写真一覧" tabindex="0"></div>
+                <div class="ig-footer">
+                    <p class="ig-hint">左右にスクロール・写真をクリックで拡大表示</p>
+                    <a href="https://www.instagram.com/carameltp_cam/" target="_blank" rel="noopener noreferrer" class="text-link">Instagram で全ての投稿を見る →</a>
+                </div>
+            </div>
+
+            <!-- データ未取得時のフォールバック -->
+            <div class="instagram-embed fade-in" id="ig-fallback">
                 <div
                     style="background: white; border-radius: var(--radius-md); padding: 2rem; box-shadow: var(--shadow-sm);">
                     <svg viewBox="0 0 24 24" width="64" height="64" style="margin-bottom: 1rem;"
@@ -203,6 +234,52 @@
             </div>
         </div>
     </section>
+
+    <!-- 写真拡大ライトボックス -->
+    <dialog class="ig-lightbox" id="ig-lightbox" aria-label="写真の拡大表示">
+        <div class="ig-lightbox__inner">
+            <button type="button" class="ig-lightbox__close" id="ig-lb-close" aria-label="閉じる">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="18" y1="6" x2="6" y2="18" />
+                    <line x1="6" y1="6" x2="18" y2="18" />
+                </svg>
+            </button>
+
+            <div class="ig-lightbox__stage" id="ig-lb-stage">
+                <button type="button" class="ig-lightbox__slide-btn ig-lightbox__slide-btn--prev" id="ig-lb-slide-prev" aria-label="前の画像" hidden>
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polyline points="15 18 9 12 15 6" />
+                    </svg>
+                </button>
+                <img class="ig-lightbox__img" id="ig-lb-img" src="" alt="">
+                <button type="button" class="ig-lightbox__slide-btn ig-lightbox__slide-btn--next" id="ig-lb-slide-next" aria-label="次の画像" hidden>
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polyline points="9 18 15 12 9 6" />
+                    </svg>
+                </button>
+                <div class="ig-lightbox__dots" id="ig-lb-dots" hidden></div>
+            </div>
+
+            <div class="ig-lightbox__sidebar">
+                <div class="ig-lightbox__meta">
+                    <a class="ig-lightbox__account" id="ig-lb-account" href="https://www.instagram.com/carameltp_cam/" target="_blank" rel="noopener noreferrer">@carameltp_cam</a>
+                    <time class="ig-lightbox__date" id="ig-lb-date"></time>
+                </div>
+                <p class="ig-lightbox__caption" id="ig-lb-caption"></p>
+                <p class="ig-lightbox__video-note" id="ig-lb-video-note" hidden>※ 動画投稿のプレビューです。動画の再生は Instagram でご覧ください。</p>
+                <div class="ig-lightbox__actions">
+                    <a class="cta-link ig-lightbox__ext" id="ig-lb-link" href="https://www.instagram.com/carameltp_cam/" target="_blank" rel="noopener noreferrer">
+                        Instagram で見る
+                    </a>
+                    <div class="ig-lightbox__post-nav">
+                        <button type="button" class="ig-lightbox__post-btn" id="ig-lb-post-prev" aria-label="前の投稿">← 前へ</button>
+                        <span class="ig-lightbox__post-pos" id="ig-lb-post-pos"></span>
+                        <button type="button" class="ig-lightbox__post-btn" id="ig-lb-post-next" aria-label="次の投稿">次へ →</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </dialog>
 
     <!-- 撮影依頼セクション -->
     <section class="section section--alt">
@@ -338,6 +415,7 @@
             <p class="copyright">&copy; 2026 caRamel#. All Rights Reserved.</p>
         </div>
     </footer>
+    <script src="assets/data/instagram-photos.js"></script>
     <script src="assets/js/main.js"></script>
 </body>
 
