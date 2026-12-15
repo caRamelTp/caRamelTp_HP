@@ -47,7 +47,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const HAS_DOCS = existsSync(join(ROOT, 'docs'));
 const DEFAULT_USERNAME = 'carameltp_cam';
-const KEEP = Math.max(1, Number(process.env.IG_KEEP || 12));
+const KEEP = Math.max(0, Number(process.env.IG_KEEP ?? 50)); // 0 なら全投稿取得
 const MAX_CAROUSEL_IMAGES = 10;
 const REFRESH_INTERVAL_DAYS = Math.max(2, Number(process.env.IG_REFRESH_DAYS || 30));
 
@@ -61,9 +61,11 @@ const IMAGE_DIRS = [
 ];
 const STATE_FILE = join(ROOT, 'scripts', 'instagram-state.json');
 
-const API_BASE = process.env.IG_API_VERSION
-    ? `https://graph.instagram.com/${process.env.IG_API_VERSION.replace(/^\/+|\/+$/g, '')}`
+const API_VERSION = (process.env.IG_API_VERSION || 'v22.0').replace(/^\/+|\/+$/g, '');
+const IG_API_BASE = process.env.IG_API_VERSION
+    ? `https://graph.instagram.com/${API_VERSION}`
     : 'https://graph.instagram.com';
+const FB_API_BASE = `https://graph.facebook.com/${API_VERSION}`;
 
 // -----------------------------------
 // ユーティリティ
@@ -231,39 +233,81 @@ function handleMarkRefreshed() {
     console.log(`Recorded token refresh date: ${state.tokenRefreshedAt}`);
 }
 
-async function fetchProfile(token) {
+async function fetchProfile(token, apiBase, userPath) {
     try {
-        const url = new URL(`${API_BASE}/me`);
-        url.searchParams.set('fields', 'user_id,username');
+        const url = new URL(`${apiBase}/${userPath}`);
+        url.searchParams.set('fields', userPath === 'me' ? 'user_id,username' : 'id,username');
         url.searchParams.set('access_token', token);
         const json = await fetchJson(url.toString());
         return json.username || DEFAULT_USERNAME;
     } catch (err) {
-        console.warn(`Could not fetch /me profile (${err.message}); using default username.`);
+        console.warn(`Could not fetch profile (${err.message}); using default username.`);
         return DEFAULT_USERNAME;
     }
 }
 
-async function fetchMediaList(token, limit) {
+async function resolveFacebookIgUserId(token) {
+    const explicit = (process.env.IG_USER_ID || '').trim();
+    if (explicit) return explicit;
+
+    // 1) システムユーザーに割り当てられた Instagram アカウントを直接探す
+    try {
+        const url = new URL(`${FB_API_BASE}/me/assigned_instagram_accounts`);
+        url.searchParams.set('fields', 'id,username');
+        url.searchParams.set('access_token', token);
+        const json = await fetchJson(url.toString());
+        const match = (json.data || []).find(a => a.username === DEFAULT_USERNAME) || json.data?.[0];
+        if (match?.id) return String(match.id);
+    } catch { /* 次の方法へ */ }
+
+    // 2) Facebook ページ経由で紐づく instagram_business_account を探す
+    try {
+        const url = new URL(`${FB_API_BASE}/me/accounts`);
+        url.searchParams.set('fields', 'id,name,instagram_business_account{id,username}');
+        url.searchParams.set('access_token', token);
+        const json = await fetchJson(url.toString());
+        for (const page of json.data || []) {
+            if (page.instagram_business_account?.id) {
+                return String(page.instagram_business_account.id);
+            }
+        }
+    } catch { /* 下でエラー */ }
+
+    throw new Error(
+        'Instagram アカウント ID を自動取得できませんでした。リポジトリの Secret に IG_USER_ID（ビジネス設定の Instagram アカウント ID）を登録してください。'
+    );
+}
+
+async function fetchMediaList(token, apiBase, userPath, limit) {
     const fieldsWithChildren =
         'id,caption,media_type,media_url,thumbnail_url,permalink,timestamp,children{id,media_type,media_url,thumbnail_url}';
     const fieldsBasic = 'id,caption,media_type,media_url,thumbnail_url,permalink,timestamp';
 
-    const buildUrl = (fields) => {
-        const url = new URL(`${API_BASE}/me/media`);
-        url.searchParams.set('fields', fields);
-        url.searchParams.set('limit', String(limit));
-        url.searchParams.set('access_token', token);
-        return url.toString();
+    const fetchPages = async (fields) => {
+        const all = [];
+        const perPage = limit > 0 ? Math.min(50, limit) : 50;
+        const firstUrl = new URL(`${apiBase}/${userPath}/media`);
+        firstUrl.searchParams.set('fields', fields);
+        firstUrl.searchParams.set('limit', String(perPage));
+        firstUrl.searchParams.set('access_token', token);
+
+        let nextUrl = firstUrl.toString();
+        let guard = 0;
+        while (nextUrl && guard++ < 20) {
+            const json = await fetchJson(nextUrl);
+            const batch = Array.isArray(json.data) ? json.data : [];
+            all.push(...batch);
+            if (limit > 0 && all.length >= limit) break;
+            nextUrl = json.paging?.next || '';
+        }
+        return all;
     };
 
     try {
-        const json = await fetchJson(buildUrl(fieldsWithChildren));
-        return Array.isArray(json.data) ? json.data : [];
+        return await fetchPages(fieldsWithChildren);
     } catch (err) {
-        console.warn(`Retrying /me/media without nested children field (${err.message})`);
-        const json = await fetchJson(buildUrl(fieldsBasic));
-        return Array.isArray(json.data) ? json.data : [];
+        console.warn(`Retrying /media without nested children field (${err.message})`);
+        return await fetchPages(fieldsBasic);
     }
 }
 
@@ -283,8 +327,15 @@ function collectGraphImageUrls(item) {
 }
 
 async function fetchFromGraphApi(token) {
-    const username = await fetchProfile(token);
-    const rawItems = await fetchMediaList(token, Math.min(50, KEEP * 2));
+    // IGAA... は Instagram Login API (graph.instagram.com)、EAA... 等は Facebook Graph API / SUAT (graph.facebook.com)
+    const isIgLoginToken = token.startsWith('IG');
+    const apiBase = isIgLoginToken ? IG_API_BASE : FB_API_BASE;
+    const userPath = isIgLoginToken ? 'me' : await resolveFacebookIgUserId(token);
+
+    console.log(`Graph API mode: ${isIgLoginToken ? 'Instagram Login' : 'Facebook / System User'} (${userPath})`);
+    const username = await fetchProfile(token, apiBase, userPath);
+    const fetchLimit = KEEP > 0 ? KEEP + 10 : 0;
+    const rawItems = await fetchMediaList(token, apiBase, userPath, fetchLimit);
     const items = rawItems.map(item => ({
         id: item.id,
         permalink: item.permalink,
@@ -376,8 +427,8 @@ async function main() {
     const token = (process.env.IG_ACCESS_TOKEN || '').trim();
 
     if (process.argv.includes('--refresh-check')) {
-        if (!token) {
-            console.log('IG_ACCESS_TOKEN is not set; skipping token refresh.');
+        if (!token || !token.startsWith('IG')) {
+            console.log('System user token or no IG Login token; skipping 60-day refresh.');
             return;
         }
         await handleRefreshCheck(token);
@@ -407,7 +458,7 @@ async function main() {
     const keepFiles = new Set();
 
     for (const item of rawItems) {
-        if (posts.length >= KEEP) break;
+        if (KEEP > 0 && posts.length >= KEEP) break;
         const safeId = sanitizeId(item.id);
         if (!safeId) continue;
 

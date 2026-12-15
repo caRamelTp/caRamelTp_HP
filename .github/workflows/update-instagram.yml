@@ -98,6 +98,7 @@ jobs:
         env:
           BEHOLD_FEED_URL: ${{ secrets.BEHOLD_FEED_URL }}
           IG_ACCESS_TOKEN: ${{ env.ACTIVE_IG_TOKEN || secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
           FORCE_IMAGES: ${{ inputs.force_images || false }}
         run: |
           if [ "$FORCE_IMAGES" = "true" ]; then
