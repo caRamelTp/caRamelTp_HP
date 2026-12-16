@@ -1,8 +1,20 @@
 // 自動生成ファイル（scripts/update-instagram.mjs）。手動編集しないでください。
 window.INSTAGRAM_PHOTOS = {
-  "updatedAt": "2026-12-15T21:39:22.882Z",
+  "updatedAt": "2026-12-16T11:12:59.826Z",
   "username": "carameltp_cam",
   "posts": [
+    {
+      "id": "17985489021152046",
+      "permalink": "https://www.instagram.com/p/DhAJ5hNO22y/",
+      "caption": ".丸の内\n\n夜の入口\n\nEntering the night, Marunouchi\n\n────────\n\n#Z5II\nNIKKOR Z 24-70mm f/2.8 S II\n\n#ARTEtokyonightstoryCP\n#hibiyamarunouchi\n#商品棚からの景色\n#nikoncreators\n\nFollow @carameltp_cam",
+      "timestamp": "2026-12-16T08:19:07+0000",
+      "date": "2026-12-16",
+      "mediaType": "IMAGE",
+      "image": "assets/images/instagram/17985489021152046.jpg",
+      "images": [
+        "assets/images/instagram/17985489021152046.jpg"
+      ]
+    },
     {
       "id": "18480353035143787",
       "permalink": "https://www.instagram.com/p/Dg-oUp2u79N/",
@@ -474,6 +486,165 @@ window.INSTAGRAM_PHOTOS = {
         "assets/images/instagram/17960942883039518.jpg",
         "assets/images/instagram/17960942883039518-2.jpg",
         "assets/images/instagram/17960942883039518-3.jpg"
+      ]
+    },
+    {
+      "id": "18088360154325419",
+      "permalink": "https://www.instagram.com/p/DfS4pP3gUBR/",
+      "caption": ".池袋 \n⁡\n佇む\n\n#Z5II\nNIKKOR Z 24-70mm f/2.8 S II\nNIKKOR Z 70-200mm f/2.8 VR S\n\n#商品棚からの景色 \n#nikoncreators\n #アベンジャーズ \n#AvengersDoomsday",
+      "timestamp": "2026-11-03T21:49:13+0000",
+      "date": "2026-11-03",
+      "mediaType": "CAROUSEL_ALBUM",
+      "image": "assets/images/instagram/18088360154325419.jpg",
+      "images": [
+        "assets/images/instagram/18088360154325419.jpg",
+        "assets/images/instagram/18088360154325419-2.jpg"
+      ]
+    },
+    {
+      "id": "18063633014798924",
+      "permalink": "https://www.instagram.com/p/DfS4ZVSkkmG/",
+      "caption": ".池袋 \n⁡\n街に座すドゥーム\n\n#Z5II\nNIKKOR Z 24-70mm f/2.8 S II\nNIKKOR Z 70-200mm f/2.8 VR S\n\n#商品棚からの景色 \n#nikoncreators\n#アベンジャーズ \n#AvengersDoomsday",
+      "timestamp": "2026-11-03T21:47:02+0000",
+      "date": "2026-11-03",
+      "mediaType": "CAROUSEL_ALBUM",
+      "image": "assets/images/instagram/18063633014798924.jpg",
+      "images": [
+        "assets/images/instagram/18063633014798924.jpg",
+        "assets/images/instagram/18063633014798924-2.jpg"
+      ]
+    },
+    {
+      "id": "18119589839050224",
+      "permalink": "https://www.instagram.com/p/DfSFf-uH5fj/",
+      "caption": ".池袋\n\nI am Doom.\n\n#Z5II\nNIKKOR Z 24-70mm f/2.8 S II\nNIKKOR Z 70-200mm f/2.8 VR S\n\n#商品棚からの景色\n#nikoncreators\n#池袋\n#アベンジャーズ",
+      "timestamp": "2026-11-03T14:22:18+0000",
+      "date": "2026-11-03",
+      "mediaType": "CAROUSEL_ALBUM",
+      "image": "assets/images/instagram/18119589839050224.jpg",
+      "images": [
+        "assets/images/instagram/18119589839050224.jpg",
+        "assets/images/instagram/18119589839050224-2.jpg",
+        "assets/images/instagram/18119589839050224-3.jpg",
+        "assets/images/instagram/18119589839050224-4.jpg"
+      ]
+    },
+    {
+      "id": "18092703722693799",
+      "permalink": "https://www.instagram.com/p/DfRZ3uaON5U/",
+      "caption": ".Smile RT Spin-off vol.4\n\n背中越しの熱\n\n#Z5II\nNIKKOR Z 70-200mm f/2.8 VR S\n\n#商品棚からの景色\n#nikoncreators\n#SmileRT\n#ライブ写真",
+      "timestamp": "2026-11-03T08:04:21+0000",
+      "date": "2026-11-03",
+      "mediaType": "IMAGE",
+      "image": "assets/images/instagram/18092703722693799.jpg",
+      "images": [
+        "assets/images/instagram/18092703722693799.jpg"
+      ]
+    },
+    {
+      "id": "18104633162317670",
+      "permalink": "https://www.instagram.com/p/DfK_LgISTMB/",
+      "caption": ".永田町\n\nビルのあいだに沈む夕日\n\n#Z5II\nNIKKOR Z 24-70mm f/2.8 S II\n\n#商品棚からの景色\n#nikoncreators\n#丸の内\n#夕景",
+      "timestamp": "2026-10-31T20:14:52+0000",
+      "date": "2026-10-31",
+      "mediaType": "IMAGE",
+      "image": "assets/images/instagram/18104633162317670.jpg",
+      "images": [
+        "assets/images/instagram/18104633162317670.jpg"
+      ]
+    },
+    {
+      "id": "18116862707017105",
+      "permalink": "https://www.instagram.com/p/DeyJ92QHxbt/",
+      "caption": ".栂池\n⁡\n待機\n⁡\n #Z5II\nNIKKOR Z 24-70mm f/2.8 S II\n⁡\n#商品棚からの景色\n#nikoncreators\n#栂池 \n#長野県",
+      "timestamp": "2026-10-22T04:45:38+0000",
+      "date": "2026-10-22",
+      "mediaType": "CAROUSEL_ALBUM",
+      "image": "assets/images/instagram/18116862707017105.jpg",
+      "images": [
+        "assets/images/instagram/18116862707017105.jpg",
+        "assets/images/instagram/18116862707017105-2.jpg"
+      ]
+    },
+    {
+      "id": "18099375935385785",
+      "permalink": "https://www.instagram.com/p/Deuouvqknp1/",
+      "caption": ".大町\n⁡\n⛰️\n⁡\n #Z5II\nNIKKOR Z 24-70mm f/2.8 S II\n⁡\n#商品棚からの景色\n#nikoncreators\n#大町\n#長野県",
+      "timestamp": "2026-10-20T19:57:29+0000",
+      "date": "2026-10-20",
+      "mediaType": "CAROUSEL_ALBUM",
+      "image": "assets/images/instagram/18099375935385785.jpg",
+      "images": [
+        "assets/images/instagram/18099375935385785.jpg",
+        "assets/images/instagram/18099375935385785-2.jpg"
+      ]
+    },
+    {
+      "id": "18086702060308334",
+      "permalink": "https://www.instagram.com/p/DeqlgOUH43K/",
+      "caption": ".安曇野\n⁡\n蕎麦の花\n⁡\n #Z5II\nNIKKOR Z 24-70mm f/2.8 S II\n⁡\n#商品棚からの景色\n#nikoncreators\n#蕎麦の花 \n#池田町",
+      "timestamp": "2026-10-19T06:12:20+0000",
+      "date": "2026-10-19",
+      "mediaType": "CAROUSEL_ALBUM",
+      "image": "assets/images/instagram/18086702060308334.jpg",
+      "images": [
+        "assets/images/instagram/18086702060308334.jpg",
+        "assets/images/instagram/18086702060308334-2.jpg",
+        "assets/images/instagram/18086702060308334-3.jpg"
+      ]
+    },
+    {
+      "id": "18013044788968126",
+      "permalink": "https://www.instagram.com/p/DenjY2Hn7zk/",
+      "caption": ".安曇野\n⁡\n祭\n⁡\n #Z5II\nNIKKOR Z 24-70mm f/2.8 S II\n⁡\n#商品棚からの景色\n#nikoncreators\n#池田町\n#池田八幡神社例大祭",
+      "timestamp": "2026-10-18T01:56:08+0000",
+      "date": "2026-10-18",
+      "mediaType": "CAROUSEL_ALBUM",
+      "image": "assets/images/instagram/18013044788968126.jpg",
+      "images": [
+        "assets/images/instagram/18013044788968126.jpg",
+        "assets/images/instagram/18013044788968126-2.jpg",
+        "assets/images/instagram/18013044788968126-3.jpg",
+        "assets/images/instagram/18013044788968126-4.jpg",
+        "assets/images/instagram/18013044788968126-5.jpg",
+        "assets/images/instagram/18013044788968126-6.jpg"
+      ]
+    },
+    {
+      "id": "18117322231812807",
+      "permalink": "https://www.instagram.com/p/DemMzd0OE_8/",
+      "caption": ".安曇野\n⁡\n今を待つ\n⁡\n #Z5II\nNIKKOR Z 24-70mm f/2.8 S II\n⁡\n#商品棚からの景色\n#nikoncreators\n#池田町 \n#池田八幡神社例大祭",
+      "timestamp": "2026-10-17T13:22:47+0000",
+      "date": "2026-10-17",
+      "mediaType": "IMAGE",
+      "image": "assets/images/instagram/18117322231812807.jpg",
+      "images": [
+        "assets/images/instagram/18117322231812807.jpg"
+      ]
+    },
+    {
+      "id": "18106656134216862",
+      "permalink": "https://www.instagram.com/p/DelMe3_OlMK/",
+      "caption": ".安曇野\n⁡\n昂める\n⁡\n #Z5II\nNIKKOR Z 24-70mm f/2.8 S II\n⁡\n#商品棚からの景色\n#nikoncreators\n#池田町\n#池田八幡神社例大祭",
+      "timestamp": "2026-10-17T04:00:44+0000",
+      "date": "2026-10-17",
+      "mediaType": "IMAGE",
+      "image": "assets/images/instagram/18106656134216862.jpg",
+      "images": [
+        "assets/images/instagram/18106656134216862.jpg"
+      ]
+    },
+    {
+      "id": "18338528353257541",
+      "permalink": "https://www.instagram.com/p/Def9uo5H0Md/",
+      "caption": ".安曇野\n⁡\nリフレクション\n⁡\n #Z5II\nNIKKOR Z 24-70mm f/2.8 S II\n⁡\n#商品棚からの景色\n#nikoncreators\n#池田町\n#池田八幡神社例大祭",
+      "timestamp": "2026-10-15T03:12:22+0000",
+      "date": "2026-10-15",
+      "mediaType": "CAROUSEL_ALBUM",
+      "image": "assets/images/instagram/18338528353257541.jpg",
+      "images": [
+        "assets/images/instagram/18338528353257541.jpg",
+        "assets/images/instagram/18338528353257541-2.jpg"
       ]
     }
   ]
