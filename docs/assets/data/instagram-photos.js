@@ -1,8 +1,20 @@
 // 自動生成ファイル（scripts/update-instagram.mjs）。手動編集しないでください。
 window.INSTAGRAM_PHOTOS = {
-  "updatedAt": "2026-12-16T11:12:59.826Z",
+  "updatedAt": "2026-12-17T12:31:19.744Z",
   "username": "carameltp_cam",
   "posts": [
+    {
+      "id": "18194050741418205",
+      "permalink": "https://www.instagram.com/p/DhC-S2ZuT08/",
+      "caption": ".東京ドームシティ\n\n冬の灯台\n\nA winter lighthouse, Tokyo Dome City\n\n────────\n\n#Z5II\nNIKKOR Z 24-70mm f/2.8 S II\n\n#サンディスクホリデーフォトコン\n#商品棚からの景色\n#nikoncreators\n#イルミネーション\n\nFollow @carameltp_cam",
+      "timestamp": "2026-12-17T10:37:52+0000",
+      "date": "2026-12-17",
+      "mediaType": "IMAGE",
+      "image": "assets/images/instagram/18194050741418205.jpg",
+      "images": [
+        "assets/images/instagram/18194050741418205.jpg"
+      ]
+    },
     {
       "id": "17985489021152046",
       "permalink": "https://www.instagram.com/p/DhAJ5hNO22y/",
@@ -632,19 +644,6 @@ window.INSTAGRAM_PHOTOS = {
       "image": "assets/images/instagram/18106656134216862.jpg",
       "images": [
         "assets/images/instagram/18106656134216862.jpg"
-      ]
-    },
-    {
-      "id": "18338528353257541",
-      "permalink": "https://www.instagram.com/p/Def9uo5H0Md/",
-      "caption": ".安曇野\n⁡\nリフレクション\n⁡\n #Z5II\nNIKKOR Z 24-70mm f/2.8 S II\n⁡\n#商品棚からの景色\n#nikoncreators\n#池田町\n#池田八幡神社例大祭",
-      "timestamp": "2026-10-15T03:12:22+0000",
-      "date": "2026-10-15",
-      "mediaType": "CAROUSEL_ALBUM",
-      "image": "assets/images/instagram/18338528353257541.jpg",
-      "images": [
-        "assets/images/instagram/18338528353257541.jpg",
-        "assets/images/instagram/18338528353257541-2.jpg"
       ]
     }
   ]
