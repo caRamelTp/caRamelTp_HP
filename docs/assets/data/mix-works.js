@@ -1,6 +1,6 @@
 // 自動生成ファイル（scripts/update-mix-works.mjs）。手動編集しないでください。
 window.MIX_WORKS = {
-  "updatedAt": "2026-12-16T23:45:26.320Z",
+  "updatedAt": "2026-12-17T21:46:38.575Z",
   "playlistId": "PLBazqsiSyyIzC6DXES-f0s0yifo024Qll",
   "total": 589,
   "recent": [
@@ -8,49 +8,49 @@ window.MIX_WORKS = {
       "id": "usy5P7ri01o",
       "title": "ファイアダンス / てきてき×晴乃なぎ×ボナ×もやちゃん【歌ってみた】",
       "channel": "Nagi Ch. 晴乃なぎ",
-      "views": 108,
+      "views": 123,
       "published": "2026-12-15"
     },
     {
       "id": "j2aayEjjtxo",
       "title": "【歌ってみた】愛言葉Ⅲ【あいうえおと×猫丸らいな／プリズムドール】",
       "channel": "Oto Ch. あいうえおと、Raina Ch. 猫丸 らいな⚡️💛",
-      "views": 295,
+      "views": 340,
       "published": "2026-12-13"
     },
     {
       "id": "cD9G7VlYdSs",
       "title": "everafter",
       "channel": "Ab7 Prince - Topic",
-      "views": 16,
+      "views": 26,
       "published": "2026-12-12"
     },
     {
       "id": "PVKq7H5f788",
       "title": "【甘く歌ってみた】ハローディストピア【けん×caRamel# - キャラメル】",
       "channel": "caRamel#、けん",
-      "views": 15,
+      "views": 17,
       "published": "2026-12-12"
     },
     {
       "id": "weI-eGHgTJ0",
       "title": "VAMPY（ワンコーラス）　歌ってみた／望月える",
       "channel": "望月える",
-      "views": 71,
+      "views": 77,
       "published": "2026-12-11"
     },
     {
       "id": "LAbR8atoVno",
       "title": "ツキミソウ / 晴乃なぎ【歌ってみた】",
       "channel": "Nagi Ch. 晴乃なぎ",
-      "views": 166,
+      "views": 168,
       "published": "2026-12-08"
     },
     {
       "id": "N1sfBhxuaE4",
       "title": "サントフォリ",
       "channel": "diabell - Topic",
-      "views": 305,
+      "views": 321,
       "published": "2026-12-07"
     },
     {
@@ -66,7 +66,7 @@ window.MIX_WORKS = {
       "id": "DzP0jXgOC4I",
       "title": "hololive production COUNTDOWN LIVE 2023▷2024 -hololive side-",
       "channel": "hololive ホロライブ - VTuber Group",
-      "views": 4790000,
+      "views": 4800000,
       "published": "2023-12-31"
     },
     {
