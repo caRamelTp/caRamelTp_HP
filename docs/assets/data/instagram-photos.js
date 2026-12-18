@@ -1,8 +1,34 @@
 // 自動生成ファイル（scripts/update-instagram.mjs）。手動編集しないでください。
 window.INSTAGRAM_PHOTOS = {
-  "updatedAt": "2026-12-17T12:31:19.744Z",
+  "updatedAt": "2026-12-18T12:06:49.434Z",
   "username": "carameltp_cam",
   "posts": [
+    {
+      "id": "18117703457183351",
+      "permalink": "https://www.instagram.com/p/DhFtFrNn131/",
+      "caption": ".渋谷\n\n日本にも、ドゥームズデイが来た\n\nDoomsday has come to Japan, Shibuya\n\n────────\n\n#Z5II\nNIKKOR Z 24-70mm f/2.8 S II\n\n#商品棚からの景色\n#nikoncreators\n#アベンジャーズ\n#ドゥームズデイ\n\nFollow @carameltp_cam",
+      "timestamp": "2026-12-18T12:00:01+0000",
+      "date": "2026-12-18",
+      "mediaType": "CAROUSEL_ALBUM",
+      "image": "assets/images/instagram/18117703457183351.jpg",
+      "images": [
+        "assets/images/instagram/18117703457183351.jpg",
+        "assets/images/instagram/18117703457183351-2.jpg",
+        "assets/images/instagram/18117703457183351-3.jpg"
+      ]
+    },
+    {
+      "id": "18102978632676844",
+      "permalink": "https://www.instagram.com/p/DhFgb9AOl11/",
+      "caption": ".東京ドームシティ\n\n甘い灯り\n\nSweet lights, Tokyo Dome City\n\n────────\n\n#Z5II\nNIKKOR Z 24-70mm f/2.8 S II\n\n#サンディスクホリデーフォトコン\n#商品棚からの景色\n#nikoncreators\n#イルミネーション\n\nFollow @carameltp_cam",
+      "timestamp": "2026-12-18T10:11:59+0000",
+      "date": "2026-12-18",
+      "mediaType": "IMAGE",
+      "image": "assets/images/instagram/18102978632676844.jpg",
+      "images": [
+        "assets/images/instagram/18102978632676844.jpg"
+      ]
+    },
     {
       "id": "18194050741418205",
       "permalink": "https://www.instagram.com/p/DhC-S2ZuT08/",
@@ -620,30 +646,6 @@ window.INSTAGRAM_PHOTOS = {
         "assets/images/instagram/18013044788968126-4.jpg",
         "assets/images/instagram/18013044788968126-5.jpg",
         "assets/images/instagram/18013044788968126-6.jpg"
-      ]
-    },
-    {
-      "id": "18117322231812807",
-      "permalink": "https://www.instagram.com/p/DemMzd0OE_8/",
-      "caption": ".安曇野\n⁡\n今を待つ\n⁡\n #Z5II\nNIKKOR Z 24-70mm f/2.8 S II\n⁡\n#商品棚からの景色\n#nikoncreators\n#池田町 \n#池田八幡神社例大祭",
-      "timestamp": "2026-10-17T13:22:47+0000",
-      "date": "2026-10-17",
-      "mediaType": "IMAGE",
-      "image": "assets/images/instagram/18117322231812807.jpg",
-      "images": [
-        "assets/images/instagram/18117322231812807.jpg"
-      ]
-    },
-    {
-      "id": "18106656134216862",
-      "permalink": "https://www.instagram.com/p/DelMe3_OlMK/",
-      "caption": ".安曇野\n⁡\n昂める\n⁡\n #Z5II\nNIKKOR Z 24-70mm f/2.8 S II\n⁡\n#商品棚からの景色\n#nikoncreators\n#池田町\n#池田八幡神社例大祭",
-      "timestamp": "2026-10-17T04:00:44+0000",
-      "date": "2026-10-17",
-      "mediaType": "IMAGE",
-      "image": "assets/images/instagram/18106656134216862.jpg",
-      "images": [
-        "assets/images/instagram/18106656134216862.jpg"
       ]
     }
   ]
