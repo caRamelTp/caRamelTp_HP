@@ -1,6 +1,6 @@
 // 自動生成ファイル（scripts/update-mix-works.mjs）。手動編集しないでください。
 window.MIX_WORKS = {
-  "updatedAt": "2026-12-17T21:46:38.575Z",
+  "updatedAt": "2026-12-18T21:36:05.023Z",
   "playlistId": "PLBazqsiSyyIzC6DXES-f0s0yifo024Qll",
   "total": 589,
   "recent": [
@@ -8,21 +8,21 @@ window.MIX_WORKS = {
       "id": "usy5P7ri01o",
       "title": "ファイアダンス / てきてき×晴乃なぎ×ボナ×もやちゃん【歌ってみた】",
       "channel": "Nagi Ch. 晴乃なぎ",
-      "views": 123,
+      "views": 136,
       "published": "2026-12-15"
     },
     {
       "id": "j2aayEjjtxo",
       "title": "【歌ってみた】愛言葉Ⅲ【あいうえおと×猫丸らいな／プリズムドール】",
       "channel": "Oto Ch. あいうえおと、Raina Ch. 猫丸 らいな⚡️💛",
-      "views": 340,
+      "views": 369,
       "published": "2026-12-13"
     },
     {
       "id": "cD9G7VlYdSs",
       "title": "everafter",
       "channel": "Ab7 Prince - Topic",
-      "views": 26,
+      "views": 37,
       "published": "2026-12-12"
     },
     {
@@ -36,28 +36,28 @@ window.MIX_WORKS = {
       "id": "weI-eGHgTJ0",
       "title": "VAMPY（ワンコーラス）　歌ってみた／望月える",
       "channel": "望月える",
-      "views": 77,
+      "views": 86,
       "published": "2026-12-11"
     },
     {
       "id": "LAbR8atoVno",
       "title": "ツキミソウ / 晴乃なぎ【歌ってみた】",
       "channel": "Nagi Ch. 晴乃なぎ",
-      "views": 168,
+      "views": 177,
       "published": "2026-12-08"
     },
     {
       "id": "N1sfBhxuaE4",
       "title": "サントフォリ",
       "channel": "diabell - Topic",
-      "views": 321,
+      "views": 337,
       "published": "2026-12-07"
     },
     {
       "id": "GsE574Dhreg",
       "title": "ハネムンウォー/Chinozo (cover) - 碧芽かぶ × caRamel#",
       "channel": "碧芽かぶ / kabrary official、caRamel#",
-      "views": 67,
+      "views": 68,
       "published": "2026-12-06"
     }
   ],
