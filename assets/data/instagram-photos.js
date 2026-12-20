@@ -1,8 +1,20 @@
 // 自動生成ファイル（scripts/update-instagram.mjs）。手動編集しないでください。
 window.INSTAGRAM_PHOTOS = {
-  "updatedAt": "2026-12-18T12:06:49.434Z",
+  "updatedAt": "2026-12-20T16:56:44.638Z",
   "username": "carameltp_cam",
   "posts": [
+    {
+      "id": "18134201827846545",
+      "permalink": "https://www.instagram.com/p/DhLYLrYuxRM/",
+      "caption": ".丸の内\n\n水鏡の街\n\nA city mirrored on the water, Marunouchi\n\n────────\n\n#Z5II\nNIKKOR Z 24-70mm f/2.8 S II\n\n#千代田で映え旅\n#商品棚からの景色\n#nikoncreators\n#tokyo\n\nFollow @carameltp_cam",
+      "timestamp": "2026-12-20T16:54:55+0000",
+      "date": "2026-12-20",
+      "mediaType": "IMAGE",
+      "image": "assets/images/instagram/18134201827846545.jpg",
+      "images": [
+        "assets/images/instagram/18134201827846545.jpg"
+      ]
+    },
     {
       "id": "18117703457183351",
       "permalink": "https://www.instagram.com/p/DhFtFrNn131/",
@@ -629,23 +641,6 @@ window.INSTAGRAM_PHOTOS = {
         "assets/images/instagram/18086702060308334.jpg",
         "assets/images/instagram/18086702060308334-2.jpg",
         "assets/images/instagram/18086702060308334-3.jpg"
-      ]
-    },
-    {
-      "id": "18013044788968126",
-      "permalink": "https://www.instagram.com/p/DenjY2Hn7zk/",
-      "caption": ".安曇野\n⁡\n祭\n⁡\n #Z5II\nNIKKOR Z 24-70mm f/2.8 S II\n⁡\n#商品棚からの景色\n#nikoncreators\n#池田町\n#池田八幡神社例大祭",
-      "timestamp": "2026-10-18T01:56:08+0000",
-      "date": "2026-10-18",
-      "mediaType": "CAROUSEL_ALBUM",
-      "image": "assets/images/instagram/18013044788968126.jpg",
-      "images": [
-        "assets/images/instagram/18013044788968126.jpg",
-        "assets/images/instagram/18013044788968126-2.jpg",
-        "assets/images/instagram/18013044788968126-3.jpg",
-        "assets/images/instagram/18013044788968126-4.jpg",
-        "assets/images/instagram/18013044788968126-5.jpg",
-        "assets/images/instagram/18013044788968126-6.jpg"
       ]
     }
   ]
