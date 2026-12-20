@@ -1,8 +1,20 @@
 // 自動生成ファイル（scripts/update-instagram.mjs）。手動編集しないでください。
 window.INSTAGRAM_PHOTOS = {
-  "updatedAt": "2026-12-20T16:56:44.638Z",
+  "updatedAt": "2026-12-20T21:11:17.508Z",
   "username": "carameltp_cam",
   "posts": [
+    {
+      "id": "18661636582009641",
+      "permalink": "https://www.instagram.com/p/DhLYdinuhy2/",
+      "caption": ".東京ドームシティ\n\nスノードームの夜\n\nA snow-globe night, Tokyo Dome City\n\n────────\n\n#Z5II\nNIKKOR Z 24-70mm f/2.8 S II\n\n#サンディスクホリデーフォトコン\n#商品棚からの景色\n#nikoncreators\n#イルミネーション\n\nFollow @carameltp_cam",
+      "timestamp": "2026-12-20T16:58:11+0000",
+      "date": "2026-12-20",
+      "mediaType": "IMAGE",
+      "image": "assets/images/instagram/18661636582009641.jpg",
+      "images": [
+        "assets/images/instagram/18661636582009641.jpg"
+      ]
+    },
     {
       "id": "18134201827846545",
       "permalink": "https://www.instagram.com/p/DhLYLrYuxRM/",
@@ -627,20 +639,6 @@ window.INSTAGRAM_PHOTOS = {
       "images": [
         "assets/images/instagram/18099375935385785.jpg",
         "assets/images/instagram/18099375935385785-2.jpg"
-      ]
-    },
-    {
-      "id": "18086702060308334",
-      "permalink": "https://www.instagram.com/p/DeqlgOUH43K/",
-      "caption": ".安曇野\n⁡\n蕎麦の花\n⁡\n #Z5II\nNIKKOR Z 24-70mm f/2.8 S II\n⁡\n#商品棚からの景色\n#nikoncreators\n#蕎麦の花 \n#池田町",
-      "timestamp": "2026-10-19T06:12:20+0000",
-      "date": "2026-10-19",
-      "mediaType": "CAROUSEL_ALBUM",
-      "image": "assets/images/instagram/18086702060308334.jpg",
-      "images": [
-        "assets/images/instagram/18086702060308334.jpg",
-        "assets/images/instagram/18086702060308334-2.jpg",
-        "assets/images/instagram/18086702060308334-3.jpg"
       ]
     }
   ]
