@@ -1,8 +1,20 @@
 // 自動生成ファイル（scripts/update-instagram.mjs）。手動編集しないでください。
 window.INSTAGRAM_PHOTOS = {
-  "updatedAt": "2026-12-20T21:11:17.508Z",
+  "updatedAt": "2026-12-21T14:27:33.805Z",
   "username": "carameltp_cam",
   "posts": [
+    {
+      "id": "18131338867909994",
+      "permalink": "https://www.instagram.com/p/DhNHWOcOwEG/",
+      "caption": ".お台場海浜公園\n\n屋形船と橋の夜\n\nNight cruise, Rainbow Bridge\n\n────────\n\n#Z5II\nNIKKOR Z 24-70mm f/2.8 S II\n\n#東京都公園協会フォトコン2026秋\n#お台場海浜公園\n#商品棚からの景色\n#nikoncreators\n\nFollow @carameltp_cam",
+      "timestamp": "2026-12-21T09:06:38+0000",
+      "date": "2026-12-21",
+      "mediaType": "IMAGE",
+      "image": "assets/images/instagram/18131338867909994.jpg",
+      "images": [
+        "assets/images/instagram/18131338867909994.jpg"
+      ]
+    },
     {
       "id": "18661636582009641",
       "permalink": "https://www.instagram.com/p/DhLYdinuhy2/",
@@ -626,19 +638,6 @@ window.INSTAGRAM_PHOTOS = {
       "images": [
         "assets/images/instagram/18116862707017105.jpg",
         "assets/images/instagram/18116862707017105-2.jpg"
-      ]
-    },
-    {
-      "id": "18099375935385785",
-      "permalink": "https://www.instagram.com/p/Deuouvqknp1/",
-      "caption": ".大町\n⁡\n⛰️\n⁡\n #Z5II\nNIKKOR Z 24-70mm f/2.8 S II\n⁡\n#商品棚からの景色\n#nikoncreators\n#大町\n#長野県",
-      "timestamp": "2026-10-20T19:57:29+0000",
-      "date": "2026-10-20",
-      "mediaType": "CAROUSEL_ALBUM",
-      "image": "assets/images/instagram/18099375935385785.jpg",
-      "images": [
-        "assets/images/instagram/18099375935385785.jpg",
-        "assets/images/instagram/18099375935385785-2.jpg"
       ]
     }
   ]
