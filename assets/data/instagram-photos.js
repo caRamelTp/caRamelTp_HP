@@ -1,8 +1,23 @@
 // 自動生成ファイル（scripts/update-instagram.mjs）。手動編集しないでください。
 window.INSTAGRAM_PHOTOS = {
-  "updatedAt": "2026-12-21T14:27:33.805Z",
+  "updatedAt": "2026-12-23T22:38:17.203Z",
   "username": "carameltp_cam",
   "posts": [
+    {
+      "id": "18125602423764673",
+      "permalink": "https://www.instagram.com/p/DhS7f5bH7fc/",
+      "caption": ".ディズニーリゾートライン\n\n星屑を運ぶ電車\n\nA train carrying stardust, Tokyo Disney Resort\n\n────────\n\n#Z5II\nNIKKOR Z 24-70mm f/2.8 S II\n\n#商品棚からの景色\n#nikoncreators\n#ディズニーリゾートライン\n#クリスマス\n\nFollow @carameltp_cam",
+      "timestamp": "2026-12-23T15:16:56+0000",
+      "date": "2026-12-23",
+      "mediaType": "CAROUSEL_ALBUM",
+      "image": "assets/images/instagram/18125602423764673.jpg",
+      "images": [
+        "assets/images/instagram/18125602423764673.jpg",
+        "assets/images/instagram/18125602423764673-2.jpg",
+        "assets/images/instagram/18125602423764673-3.jpg",
+        "assets/images/instagram/18125602423764673-4.jpg"
+      ]
+    },
     {
       "id": "18131338867909994",
       "permalink": "https://www.instagram.com/p/DhNHWOcOwEG/",
@@ -625,19 +640,6 @@ window.INSTAGRAM_PHOTOS = {
       "image": "assets/images/instagram/18104633162317670.jpg",
       "images": [
         "assets/images/instagram/18104633162317670.jpg"
-      ]
-    },
-    {
-      "id": "18116862707017105",
-      "permalink": "https://www.instagram.com/p/DeyJ92QHxbt/",
-      "caption": ".栂池\n⁡\n待機\n⁡\n #Z5II\nNIKKOR Z 24-70mm f/2.8 S II\n⁡\n#商品棚からの景色\n#nikoncreators\n#栂池 \n#長野県",
-      "timestamp": "2026-10-22T04:45:38+0000",
-      "date": "2026-10-22",
-      "mediaType": "CAROUSEL_ALBUM",
-      "image": "assets/images/instagram/18116862707017105.jpg",
-      "images": [
-        "assets/images/instagram/18116862707017105.jpg",
-        "assets/images/instagram/18116862707017105-2.jpg"
       ]
     }
   ]
