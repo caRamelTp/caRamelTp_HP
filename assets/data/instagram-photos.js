@@ -1,8 +1,24 @@
 // 自動生成ファイル（scripts/update-instagram.mjs）。手動編集しないでください。
 window.INSTAGRAM_PHOTOS = {
-  "updatedAt": "2026-12-23T22:38:17.203Z",
+  "updatedAt": "2026-12-25T13:11:45.956Z",
   "username": "carameltp_cam",
   "posts": [
+    {
+      "id": "17996886869859116",
+      "permalink": "https://www.instagram.com/p/DhXWD_nHyau/",
+      "caption": ".日比谷\n\nヒーローの聖夜\n\nA heroes' holy night, Hibiya\n\n────────\n\n#Z5II\nNIKKOR Z 24-70mm f/2.8 S II\n\n#商品棚からの景色\n#nikoncreators\n#アベンジャーズ\n#クリスマス\n\nFollow @carameltp_cam",
+      "timestamp": "2026-12-25T08:26:01+0000",
+      "date": "2026-12-25",
+      "mediaType": "CAROUSEL_ALBUM",
+      "image": "assets/images/instagram/17996886869859116.jpg",
+      "images": [
+        "assets/images/instagram/17996886869859116.jpg",
+        "assets/images/instagram/17996886869859116-2.jpg",
+        "assets/images/instagram/17996886869859116-3.jpg",
+        "assets/images/instagram/17996886869859116-4.jpg",
+        "assets/images/instagram/17996886869859116-5.jpg"
+      ]
+    },
     {
       "id": "18125602423764673",
       "permalink": "https://www.instagram.com/p/DhS7f5bH7fc/",
@@ -628,18 +644,6 @@ window.INSTAGRAM_PHOTOS = {
       "image": "assets/images/instagram/18092703722693799.jpg",
       "images": [
         "assets/images/instagram/18092703722693799.jpg"
-      ]
-    },
-    {
-      "id": "18104633162317670",
-      "permalink": "https://www.instagram.com/p/DfK_LgISTMB/",
-      "caption": ".永田町\n\nビルのあいだに沈む夕日\n\n#Z5II\nNIKKOR Z 24-70mm f/2.8 S II\n\n#商品棚からの景色\n#nikoncreators\n#丸の内\n#夕景",
-      "timestamp": "2026-10-31T20:14:52+0000",
-      "date": "2026-10-31",
-      "mediaType": "IMAGE",
-      "image": "assets/images/instagram/18104633162317670.jpg",
-      "images": [
-        "assets/images/instagram/18104633162317670.jpg"
       ]
     }
   ]
