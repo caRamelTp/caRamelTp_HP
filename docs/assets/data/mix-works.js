@@ -1,64 +1,64 @@
 // 自動生成ファイル（scripts/update-mix-works.mjs）。手動編集しないでください。
 window.MIX_WORKS = {
-  "updatedAt": "2026-12-17T21:46:38.575Z",
+  "updatedAt": "2026-12-26T21:23:32.391Z",
   "playlistId": "PLBazqsiSyyIzC6DXES-f0s0yifo024Qll",
-  "total": 589,
+  "total": 617,
   "recent": [
+    {
+      "id": "Fq7fmUuiJCA",
+      "title": "ぽかぽかの星 / 晴乃なぎ【歌ってみた】",
+      "channel": "Nagi Ch. 晴乃なぎ",
+      "views": 54,
+      "published": null
+    },
     {
       "id": "usy5P7ri01o",
       "title": "ファイアダンス / てきてき×晴乃なぎ×ボナ×もやちゃん【歌ってみた】",
       "channel": "Nagi Ch. 晴乃なぎ",
-      "views": 123,
+      "views": 179,
       "published": "2026-12-15"
     },
     {
       "id": "j2aayEjjtxo",
       "title": "【歌ってみた】愛言葉Ⅲ【あいうえおと×猫丸らいな／プリズムドール】",
       "channel": "Oto Ch. あいうえおと、Raina Ch. 猫丸 らいな⚡️💛",
-      "views": 340,
+      "views": 473,
       "published": "2026-12-13"
     },
     {
       "id": "cD9G7VlYdSs",
-      "title": "everafter",
+      "title": "エバーアフター",
       "channel": "Ab7 Prince - Topic",
-      "views": 26,
+      "views": 113,
       "published": "2026-12-12"
     },
     {
       "id": "PVKq7H5f788",
       "title": "【甘く歌ってみた】ハローディストピア【けん×caRamel# - キャラメル】",
       "channel": "caRamel#、けん",
-      "views": 17,
+      "views": 20,
       "published": "2026-12-12"
     },
     {
       "id": "weI-eGHgTJ0",
       "title": "VAMPY（ワンコーラス）　歌ってみた／望月える",
       "channel": "望月える",
-      "views": 77,
+      "views": 129,
       "published": "2026-12-11"
     },
     {
       "id": "LAbR8atoVno",
       "title": "ツキミソウ / 晴乃なぎ【歌ってみた】",
       "channel": "Nagi Ch. 晴乃なぎ",
-      "views": 168,
+      "views": 205,
       "published": "2026-12-08"
     },
     {
       "id": "N1sfBhxuaE4",
       "title": "サントフォリ",
       "channel": "diabell - Topic",
-      "views": 321,
+      "views": 454,
       "published": "2026-12-07"
-    },
-    {
-      "id": "GsE574Dhreg",
-      "title": "ハネムンウォー/Chinozo (cover) - 碧芽かぶ × caRamel#",
-      "channel": "碧芽かぶ / kabrary official、caRamel#",
-      "views": 67,
-      "published": "2026-12-06"
     }
   ],
   "popular": [
