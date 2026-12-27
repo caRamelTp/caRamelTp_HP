@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Photo | caRamel#</title>
-    <meta name="description" content="caRamel# の写真撮影サービス。ライブ撮影・ポートレート撮影のご依頼を承っています。">
+    <meta name="description" content="caRamel# の写真撮影サービス。サウンドエンジニアの視点を活かしたライブ撮影（¥15,000〜）やポートレート・アイコン撮影（¥5,000〜）のご依頼を承っています。">
     <link rel="stylesheet" href="assets/css/reset.css">
     <link rel="stylesheet" href="assets/css/style.css">
     <style>
@@ -37,6 +37,7 @@
 
         .photo-card {
             background: white;
+            border: 1px solid var(--color-border);
             border-radius: var(--radius-md);
             padding: 2rem;
             box-shadow: var(--shadow-sm);
@@ -50,22 +51,163 @@
             font-weight: 600;
         }
 
+        .photo-lead {
+            color: var(--color-text-light);
+            line-height: 1.9;
+        }
+
+        .photo-lead-note {
+            margin-top: 0.75rem;
+            font-size: 0.875rem;
+            color: var(--color-text-muted);
+        }
+
+        .photo-subhead {
+            margin: 1.75rem 0 0.875rem;
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--color-text);
+            padding-bottom: 0.5rem;
+            border-bottom: 1px solid var(--color-border);
+        }
+
+        .photo-subhead--first {
+            margin-top: 0;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 0.875rem;
+            margin-top: 0.75rem;
+        }
+
+        .feature-item {
+            background: var(--color-bg);
+            border: 1px solid var(--color-border);
+            border-radius: 8px;
+            padding: 1rem 1.125rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.35rem;
+        }
+
+        .feature-item__num {
+            font-family: var(--font-en);
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: var(--color-accent-text);
+            letter-spacing: 0.06em;
+        }
+
+        .feature-item__text {
+            font-size: 0.9rem;
+            color: var(--color-text);
+            line-height: 1.65;
+        }
+
+        .plan-hero {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.5rem 1.25rem;
+            background: var(--color-bg);
+            border: 1px solid var(--color-border);
+            border-left: 3px solid var(--color-accent);
+            border-radius: 0 8px 8px 0;
+            padding: 1.125rem 1.375rem;
+            margin: 0.75rem 0 1.25rem;
+        }
+
+        .plan-hero__title {
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: var(--color-text);
+        }
+
+        .plan-hero__sub {
+            display: block;
+            font-size: 0.8125rem;
+            font-weight: 400;
+            color: var(--color-text-light);
+            margin-top: 0.15rem;
+        }
+
+        .plan-hero__price {
+            font-family: var(--font-en);
+            font-size: 1.75rem;
+            font-weight: 600;
+            color: var(--color-accent-text);
+            font-variant-numeric: tabular-nums;
+            line-height: 1.2;
+            white-space: nowrap;
+        }
+
+        .plan-hero__price small {
+            font-family: var(--font-jp);
+            font-size: 0.8125rem;
+            font-weight: 400;
+            color: var(--color-text-light);
+            margin-left: 0.35rem;
+        }
+
+        .plan-specs {
+            margin: 0;
+        }
+
+        .plan-specs__row {
+            display: grid;
+            grid-template-columns: 7.5rem minmax(0, 1fr);
+            gap: 0.5rem 1.25rem;
+            padding: 0.75rem 0;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+            font-size: 0.9375rem;
+            line-height: 1.75;
+        }
+
+        .plan-specs__row:last-child {
+            border-bottom: none;
+        }
+
+        .plan-specs dt {
+            font-weight: 600;
+            color: var(--color-text);
+        }
+
+        .plan-specs dd {
+            color: var(--color-text-light);
+            margin: 0;
+        }
+
+        .plan-specs__note {
+            display: block;
+            font-size: 0.8125rem;
+            color: var(--color-text-muted);
+            margin-top: 0.2rem;
+        }
+
         .price-table {
             width: 100%;
             border-collapse: collapse;
-            margin: 1rem 0;
+            margin: 0.75rem 0 0;
         }
 
         .price-table th,
         .price-table td {
-            padding: 1rem;
+            padding: 0.875rem 0.5rem;
             text-align: left;
-            border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+        }
+
+        .price-table tr:last-child td {
+            border-bottom: none;
         }
 
         .price-table th {
             background: var(--color-bg-alt);
             font-weight: 500;
+            padding: 0.75rem 1rem;
         }
 
         .price-table th:last-child {
@@ -73,8 +215,8 @@
         }
 
         .price-highlight {
-            font-size: 1.5rem;
-            font-weight: 500;
+            font-size: 1.25rem;
+            font-weight: 600;
             color: var(--color-accent-text);
             font-variant-numeric: tabular-nums;
         }
@@ -85,8 +227,8 @@
         }
 
         .equipment-list li {
-            padding: 0.5rem 0;
-            padding-left: 1.5rem;
+            padding: 0.45rem 0;
+            padding-left: 1.25rem;
             position: relative;
             color: var(--color-text-light);
         }
@@ -112,10 +254,17 @@
         }
 
         .notice-list li {
-            padding: 0.75rem 0;
-            padding-left: 1.5rem;
+            padding: 0.65rem 0;
+            padding-left: 1.25rem;
             position: relative;
             border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+            font-size: 0.925rem;
+            color: var(--color-text-light);
+            line-height: 1.75;
+        }
+
+        .notice-list li:last-child {
+            border-bottom: none;
         }
 
         .notice-list li::before {
@@ -131,17 +280,35 @@
                 padding: 1.5rem;
             }
 
+            .feature-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .plan-hero {
+                padding: 1rem 1.125rem;
+            }
+
+            .plan-hero__price {
+                font-size: 1.45rem;
+            }
+
+            .plan-specs__row {
+                grid-template-columns: 1fr;
+                gap: 0.15rem;
+                font-size: 0.875rem;
+            }
+
             .price-table {
-                font-size: 0.85rem;
+                font-size: 0.875rem;
             }
 
             .price-table th,
             .price-table td {
-                padding: 0.75rem 0.5rem;
+                padding: 0.75rem 0.25rem;
             }
 
             .price-highlight {
-                font-size: 1.15rem;
+                font-size: 1.125rem;
             }
         }
     </style>
@@ -287,11 +454,122 @@
             <h2 class="section-title">撮影依頼について</h2>
 
             <div class="photo-card fade-in">
-                <h3>撮影について</h3>
-                <p style="color: var(--color-text-light); line-height: 1.8;">
-                    主に関東を中心にライブ撮影、ポートレート撮影等を中心に<br>
-                    撮影をさせて頂いています。
+                <h3>ライブ撮影について</h3>
+                <p class="photo-lead">
+                    サウンドエンジニアとして培ってきた知見を土台に、音楽への深い理解をもってライブやコンサートの撮影を行っています。ステージで演者が放つ刹那の煌めきから、客席と響き合う一体感まで、その日・その会場でしか生まれないかけがえのない一瞬を写真として切り取ります。
                 </p>
+                <p class="photo-lead-note">※ライブ撮影のほか、<a href="#portrait-plan" class="text-link">ポートレート・アイコン用撮影</a>も承っています。</p>
+
+                <h4 class="photo-subhead">撮影の特徴</h4>
+                <div class="feature-grid">
+                    <div class="feature-item">
+                        <span class="feature-item__num">01</span>
+                        <p class="feature-item__text">音響に関する知見を活かした、的確な撮影ポジションの選定</p>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-item__num">02</span>
+                        <p class="feature-item__text">ステージの躍動感や会場の熱量を逃さず捉えるカメラワーク</p>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-item__num">03</span>
+                        <p class="feature-item__text">出演者一人ひとりの個性や持ち味を引き立てるアングル選び</p>
+                    </div>
+                </div>
+
+                <h4 class="photo-subhead">撮影実績</h4>
+                <ul class="notice-list">
+                    <li>フリーランスのカメラマンとして、数々のライブハウスやコンサートホールでの撮影を担当</li>
+                    <li>アーティスト・シンガーへのオフィシャル写真提供実績あり</li>
+                    <li>4,200万人規模のフォロワーを抱える海外メディアをはじめ、複数媒体への掲載歴あり</li>
+                </ul>
+            </div>
+
+            <div class="photo-card fade-in">
+                <h3>料金プラン・提供内容（ライブ撮影）</h3>
+
+                <h4 class="photo-subhead photo-subhead--first">基本プラン</h4>
+                <div class="plan-hero">
+                    <div class="plan-hero__title">
+                        ライブ本編の撮影（30分まで）
+                        <span class="plan-hero__sub">枚数制限なし・高解像度JPEG納品</span>
+                    </div>
+                    <div class="plan-hero__price">¥15,000<small>＋交通費</small></div>
+                </div>
+
+                <dl class="plan-specs">
+                    <div class="plan-specs__row">
+                        <dt>交通費</dt>
+                        <dd>当方の最寄り駅から会場最寄り駅までの実費を別途ご負担いただきます。</dd>
+                    </div>
+                    <div class="plan-specs__row">
+                        <dt>納品枚数</dt>
+                        <dd>枚数制限なし<span class="plan-specs__note">選定・レタッチ編集を終えた全カットを納品いたします。</span></dd>
+                    </div>
+                    <div class="plan-specs__row">
+                        <dt>納品形式</dt>
+                        <dd>高解像度JPEG形式<span class="plan-specs__note">SNS投稿向けなど軽量なデータをご希望の際は、あらかじめお伝えください。</span></dd>
+                    </div>
+                    <div class="plan-specs__row">
+                        <dt>納期目安</dt>
+                        <dd>撮影日から1週間〜10日ほど<span class="plan-specs__note">集合写真など、ご希望の数カットのみ当日中にお渡しすることも可能です。</span></dd>
+                    </div>
+                </dl>
+
+                <h4 class="photo-subhead">追加オプション</h4>
+                <table class="price-table">
+                    <tr>
+                        <td>リハーサル・バックステージ（舞台裏）撮影</td>
+                        <td><span class="price-highlight">+¥10,000</span></td>
+                    </tr>
+                    <tr>
+                        <td>撮影時間の当日延長（30分追加）</td>
+                        <td><span class="price-highlight">+¥10,000</span></td>
+                    </tr>
+                </table>
+
+                <h4 class="photo-subhead">ご依頼にあたっての注意事項</h4>
+                <ul class="notice-list">
+                    <li>基本の対応エリアは東京23区内の会場となります。23区外での撮影をご希望の場合は別途お問い合わせください。</li>
+                    <li>会場内での撮影可否・許可については、あらかじめ必ずご確認をお願いいたします。</li>
+                    <li>バックステージパス等の関係者パスが必要な際は、あらかじめ必ずご手配ください。</li>
+                    <li>ステージ上からの撮影可否および範囲は、各会場が定めるルール・規定に則ります。</li>
+                    <li>会場側で撮影機材の持ち込みに制約がある場合は、あらかじめご相談ください。</li>
+                    <li>お撮りした写真は今後の実績紹介として、WebサイトやInstagram等に掲載させていただく場合があります（掲載を希望されない場合はお知らせください）。</li>
+                </ul>
+            </div>
+
+            <div class="photo-card fade-in" id="portrait-plan">
+                <h3>料金プラン（ポートレート・アイコン用撮影）</h3>
+                <p class="photo-lead">
+                    SNSのアイコンやプロフィール用などのポートレート撮影も承っています。撮影場所やご希望のイメージなど、詳細はお気軽にご相談ください。
+                </p>
+                <table class="price-table">
+                    <tr>
+                        <td>通常プラン（60分）</td>
+                        <td><span class="price-highlight">¥8,000〜</span></td>
+                    </tr>
+                    <tr>
+                        <td>
+                            ポートフォリオ掲載OKの方限定（60分）
+                            <span class="price-table__note">撮影した写真を実績・ポートフォリオとしてWebサイトやSNS等に掲載可能な方限定の料金です</span>
+                        </td>
+                        <td><span class="price-highlight">¥5,000〜</span></td>
+                    </tr>
+                </table>
+            </div>
+
+            <div class="photo-card fade-in">
+                <h3>キャンセル料について</h3>
+                <table class="price-table">
+                    <tr>
+                        <td>撮影日の2週間以内</td>
+                        <td><strong>50%</strong></td>
+                    </tr>
+                    <tr>
+                        <td>撮影日の1週間以内</td>
+                        <td><strong>100%</strong></td>
+                    </tr>
+                </table>
             </div>
 
             <div class="photo-card fade-in">
@@ -312,87 +590,6 @@
                     <li>TAMRON 28-75mm f/2.8 MACRO</li>
                     <li>AF NIKKOR 35-135mm f/3.5-4.5</li>
                 </ul>
-            </div>
-
-            <div class="photo-card fade-in">
-                <h3>料金プラン</h3>
-
-                <h4 style="margin: 1.5rem 0 1rem; font-size: 1.1rem;">【ライブ撮影(写真・個人)】</h4>
-                <table class="price-table">
-                    <tr>
-                        <th>内容</th>
-                        <th>料金</th>
-                    </tr>
-                    <tr>
-                        <td data-label="内容">ライブ撮影（写真・個人）</td>
-                        <td data-label="料金"><span class="price-highlight">¥7,000</span> ＋交通費</td>
-                    </tr>
-                </table>
-                <ul class="notice-list">
-                    <li>個人依頼される場合は主催者様に許可をいただいてください。</li>
-                    <li>交通費は最寄り駅よりライブハウスの最寄り駅までの金額となります。</li>
-                </ul>
-
-                <h4 style="margin: 1.5rem 0 1rem; font-size: 1.1rem;">【ライブ撮影(写真・全体)】</h4>
-                <table class="price-table">
-                    <tr>
-                        <th>内容</th>
-                        <th>料金</th>
-                    </tr>
-                    <tr>
-                        <td data-label="内容">片部</td>
-                        <td data-label="料金"><span class="price-highlight">¥15,000</span>（交通費含む※関東圏のみ）</td>
-                    </tr>
-                    <tr>
-                        <td data-label="内容">両部</td>
-                        <td data-label="料金"><span class="price-highlight">¥20,000</span>（交通費含む※関東圏のみ）</td>
-                    </tr>
-                </table>
-                <ul class="notice-list">
-                    <li>関東以外の遠征撮影も承っております。上記料金に交通費分上乗せさせていただきます。</li>
-                    <li>目安：大阪府内 30,000円（交通費含む）</li>
-                </ul>
-
-                <h4 style="margin: 1.5rem 0 1rem; font-size: 1.1rem;">【動画撮影】</h4>
-                <table class="price-table">
-                    <tr>
-                        <th>内容</th>
-                        <th>料金</th>
-                    </tr>
-                    <tr>
-                        <td data-label="内容">映像（定点）1曲あたり</td>
-                        <td data-label="料金"><span class="price-highlight">¥500</span>（一眼レフ使用）</td>
-                    </tr>
-                    <tr>
-                        <td data-label="内容">全体の動画のみ（片部）</td>
-                        <td data-label="料金"><span class="price-highlight">¥15,000</span>（交通費含む※関東圏のみ）</td>
-                    </tr>
-                    <tr>
-                        <td data-label="内容">全体の動画のみ（両部）</td>
-                        <td data-label="料金"><span class="price-highlight">¥20,000</span>（交通費含む※関東圏のみ）</td>
-                    </tr>
-                </table>
-                <ul class="notice-list">
-                    <li>機材の関係で写真または動画どちらかのご依頼しか承れませんのでご了承ください。</li>
-                </ul>
-            </div>
-
-            <div class="photo-card fade-in">
-                <h3>キャンセル料について</h3>
-                <table class="price-table">
-                    <tr>
-                        <th>期間</th>
-                        <th>キャンセル料</th>
-                    </tr>
-                    <tr>
-                        <td data-label="期間">2週間以内</td>
-                        <td data-label="キャンセル料"><strong>50%</strong></td>
-                    </tr>
-                    <tr>
-                        <td data-label="期間">1週間以内</td>
-                        <td data-label="キャンセル料"><strong>100%</strong></td>
-                    </tr>
-                </table>
             </div>
 
             <div class="cta-block fade-in">
