@@ -1,6 +1,6 @@
 // 自動生成ファイル（scripts/update-mix-works.mjs）。手動編集しないでください。
 window.MIX_WORKS = {
-  "updatedAt": "2026-12-26T21:23:32.391Z",
+  "updatedAt": "2026-12-27T21:53:15.816Z",
   "playlistId": "PLBazqsiSyyIzC6DXES-f0s0yifo024Qll",
   "total": 617,
   "recent": [
@@ -8,28 +8,28 @@ window.MIX_WORKS = {
       "id": "Fq7fmUuiJCA",
       "title": "ぽかぽかの星 / 晴乃なぎ【歌ってみた】",
       "channel": "Nagi Ch. 晴乃なぎ",
-      "views": 54,
+      "views": 70,
       "published": null
     },
     {
       "id": "usy5P7ri01o",
       "title": "ファイアダンス / てきてき×晴乃なぎ×ボナ×もやちゃん【歌ってみた】",
       "channel": "Nagi Ch. 晴乃なぎ",
-      "views": 179,
+      "views": 185,
       "published": "2026-12-15"
     },
     {
       "id": "j2aayEjjtxo",
       "title": "【歌ってみた】愛言葉Ⅲ【あいうえおと×猫丸らいな／プリズムドール】",
       "channel": "Oto Ch. あいうえおと、Raina Ch. 猫丸 らいな⚡️💛",
-      "views": 473,
+      "views": 484,
       "published": "2026-12-13"
     },
     {
       "id": "cD9G7VlYdSs",
       "title": "エバーアフター",
       "channel": "Ab7 Prince - Topic",
-      "views": 113,
+      "views": 120,
       "published": "2026-12-12"
     },
     {
@@ -50,14 +50,14 @@ window.MIX_WORKS = {
       "id": "LAbR8atoVno",
       "title": "ツキミソウ / 晴乃なぎ【歌ってみた】",
       "channel": "Nagi Ch. 晴乃なぎ",
-      "views": 205,
+      "views": 208,
       "published": "2026-12-08"
     },
     {
       "id": "N1sfBhxuaE4",
       "title": "サントフォリ",
       "channel": "diabell - Topic",
-      "views": 454,
+      "views": 476,
       "published": "2026-12-07"
     }
   ],
