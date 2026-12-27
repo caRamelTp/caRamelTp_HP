@@ -1,8 +1,20 @@
 // 自動生成ファイル（scripts/update-instagram.mjs）。手動編集しないでください。
 window.INSTAGRAM_PHOTOS = {
-  "updatedAt": "2026-12-25T13:11:45.956Z",
+  "updatedAt": "2026-12-27T12:45:52.848Z",
   "username": "carameltp_cam",
   "posts": [
+    {
+      "id": "17924100291540379",
+      "permalink": "https://www.instagram.com/p/DhchrQ1Ohpo/",
+      "caption": ".鎌倉\n\n車窓の富士\n\nMt. Fuji through the window, Kamakura\n\n────────\n\n#Z5II\nNIKKOR Z 24-70mm f/2.8 S II\n\n#nikoncreators\n#nikoncreators_2026lightandtexture\n#商品棚からの景色\n#車窓\n\nFollow @carameltp_cam",
+      "timestamp": "2026-12-27T08:47:32+0000",
+      "date": "2026-12-27",
+      "mediaType": "IMAGE",
+      "image": "assets/images/instagram/17924100291540379.jpg",
+      "images": [
+        "assets/images/instagram/17924100291540379.jpg"
+      ]
+    },
     {
       "id": "17996886869859116",
       "permalink": "https://www.instagram.com/p/DhXWD_nHyau/",
@@ -632,18 +644,6 @@ window.INSTAGRAM_PHOTOS = {
         "assets/images/instagram/18119589839050224-2.jpg",
         "assets/images/instagram/18119589839050224-3.jpg",
         "assets/images/instagram/18119589839050224-4.jpg"
-      ]
-    },
-    {
-      "id": "18092703722693799",
-      "permalink": "https://www.instagram.com/p/DfRZ3uaON5U/",
-      "caption": ".Smile RT Spin-off vol.4\n\n背中越しの熱\n\n#Z5II\nNIKKOR Z 70-200mm f/2.8 VR S\n\n#商品棚からの景色\n#nikoncreators\n#SmileRT\n#ライブ写真",
-      "timestamp": "2026-11-03T08:04:21+0000",
-      "date": "2026-11-03",
-      "mediaType": "IMAGE",
-      "image": "assets/images/instagram/18092703722693799.jpg",
-      "images": [
-        "assets/images/instagram/18092703722693799.jpg"
       ]
     }
   ]
