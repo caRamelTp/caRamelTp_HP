@@ -1,8 +1,20 @@
 // 自動生成ファイル（scripts/update-instagram.mjs）。手動編集しないでください。
 window.INSTAGRAM_PHOTOS = {
-  "updatedAt": "2026-12-27T12:45:52.848Z",
+  "updatedAt": "2026-12-28T15:44:32.967Z",
   "username": "carameltp_cam",
   "posts": [
+    {
+      "id": "17972417124213904",
+      "permalink": "https://www.instagram.com/p/Dhfk70XOi1Y/",
+      "caption": ".船橋\n\n一日の終わりに\n\nAt the end of the day, Funabashi\n\n────────\n\n#Z5II\nNIKKOR Z 24-70mm f/2.8 S II\n\n#nikoncreators\n#nikoncreators_2026lightandtexture\n#商品棚からの景色\n#夕景\n\nFollow @carameltp_cam",
+      "timestamp": "2026-12-28T13:13:02+0000",
+      "date": "2026-12-28",
+      "mediaType": "IMAGE",
+      "image": "assets/images/instagram/17972417124213904.jpg",
+      "images": [
+        "assets/images/instagram/17972417124213904.jpg"
+      ]
+    },
     {
       "id": "17924100291540379",
       "permalink": "https://www.instagram.com/p/DhchrQ1Ohpo/",
@@ -629,21 +641,6 @@ window.INSTAGRAM_PHOTOS = {
       "images": [
         "assets/images/instagram/18063633014798924.jpg",
         "assets/images/instagram/18063633014798924-2.jpg"
-      ]
-    },
-    {
-      "id": "18119589839050224",
-      "permalink": "https://www.instagram.com/p/DfSFf-uH5fj/",
-      "caption": ".池袋\n\nI am Doom.\n\n#Z5II\nNIKKOR Z 24-70mm f/2.8 S II\nNIKKOR Z 70-200mm f/2.8 VR S\n\n#商品棚からの景色\n#nikoncreators\n#池袋\n#アベンジャーズ",
-      "timestamp": "2026-11-03T14:22:18+0000",
-      "date": "2026-11-03",
-      "mediaType": "CAROUSEL_ALBUM",
-      "image": "assets/images/instagram/18119589839050224.jpg",
-      "images": [
-        "assets/images/instagram/18119589839050224.jpg",
-        "assets/images/instagram/18119589839050224-2.jpg",
-        "assets/images/instagram/18119589839050224-3.jpg",
-        "assets/images/instagram/18119589839050224-4.jpg"
       ]
     }
   ]
