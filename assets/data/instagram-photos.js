@@ -1,8 +1,20 @@
 // 自動生成ファイル（scripts/update-instagram.mjs）。手動編集しないでください。
 window.INSTAGRAM_PHOTOS = {
-  "updatedAt": "2026-12-28T15:44:32.967Z",
+  "updatedAt": "2026-12-29T23:11:17.286Z",
   "username": "carameltp_cam",
   "posts": [
+    {
+      "id": "18013406555787123",
+      "permalink": "https://www.instagram.com/p/DhigA1NOLnf/",
+      "caption": ".熱海\n\n海の窓\n\nA window to the sea, Atami\n\n────────\n\n#Z5II\nNIKKOR Z 24-70mm f/2.8 S II\n\n#nikoncreators\n#nikoncreators_2026lightandtexture\n#商品棚からの景色\n#海\n\nFollow @carameltp_cam",
+      "timestamp": "2026-12-29T16:26:54+0000",
+      "date": "2026-12-29",
+      "mediaType": "IMAGE",
+      "image": "assets/images/instagram/18013406555787123.jpg",
+      "images": [
+        "assets/images/instagram/18013406555787123.jpg"
+      ]
+    },
     {
       "id": "17972417124213904",
       "permalink": "https://www.instagram.com/p/Dhfk70XOi1Y/",
@@ -628,19 +640,6 @@ window.INSTAGRAM_PHOTOS = {
       "images": [
         "assets/images/instagram/18088360154325419.jpg",
         "assets/images/instagram/18088360154325419-2.jpg"
-      ]
-    },
-    {
-      "id": "18063633014798924",
-      "permalink": "https://www.instagram.com/p/DfS4ZVSkkmG/",
-      "caption": ".池袋 \n⁡\n街に座すドゥーム\n\n#Z5II\nNIKKOR Z 24-70mm f/2.8 S II\nNIKKOR Z 70-200mm f/2.8 VR S\n\n#商品棚からの景色 \n#nikoncreators\n#アベンジャーズ \n#AvengersDoomsday",
-      "timestamp": "2026-11-03T21:47:02+0000",
-      "date": "2026-11-03",
-      "mediaType": "CAROUSEL_ALBUM",
-      "image": "assets/images/instagram/18063633014798924.jpg",
-      "images": [
-        "assets/images/instagram/18063633014798924.jpg",
-        "assets/images/instagram/18063633014798924-2.jpg"
       ]
     }
   ]
