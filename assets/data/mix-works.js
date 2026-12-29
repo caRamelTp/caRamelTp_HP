@@ -1,49 +1,49 @@
 // 自動生成ファイル（scripts/update-mix-works.mjs）。手動編集しないでください。
 window.MIX_WORKS = {
-  "updatedAt": "2026-12-29T01:29:22.026Z",
+  "updatedAt": "2026-12-29T23:05:20.342Z",
   "playlistId": "PLBazqsiSyyIzC6DXES-f0s0yifo024Qll",
-  "total": 617,
+  "total": 650,
   "recent": [
     {
       "id": "Fq7fmUuiJCA",
       "title": "ぽかぽかの星 / 晴乃なぎ【歌ってみた】",
       "channel": "Nagi Ch. 晴乃なぎ",
-      "views": 78,
+      "views": 79,
       "published": null
     },
     {
       "id": "usy5P7ri01o",
       "title": "ファイアダンス / てきてき×晴乃なぎ×ボナ×もやちゃん【歌ってみた】",
       "channel": "Nagi Ch. 晴乃なぎ",
-      "views": 196,
+      "views": 201,
       "published": "2026-12-15"
     },
     {
       "id": "j2aayEjjtxo",
       "title": "【歌ってみた】愛言葉Ⅲ【あいうえおと×猫丸らいな／プリズムドール】",
       "channel": "Oto Ch. あいうえおと、Raina Ch. 猫丸 らいな⚡️💛",
-      "views": 487,
+      "views": 492,
       "published": "2026-12-13"
     },
     {
       "id": "cD9G7VlYdSs",
       "title": "エバーアフター",
       "channel": "Ab7 Prince - Topic",
-      "views": 127,
+      "views": 135,
       "published": "2026-12-12"
     },
     {
       "id": "PVKq7H5f788",
       "title": "【甘く歌ってみた】ハローディストピア【けん×caRamel# - キャラメル】",
       "channel": "caRamel#、けん",
-      "views": 20,
+      "views": 23,
       "published": "2026-12-12"
     },
     {
       "id": "weI-eGHgTJ0",
       "title": "VAMPY（ワンコーラス）　歌ってみた／望月える",
       "channel": "望月える",
-      "views": 133,
+      "views": 136,
       "published": "2026-12-11"
     },
     {
@@ -57,7 +57,7 @@ window.MIX_WORKS = {
       "id": "N1sfBhxuaE4",
       "title": "サントフォリ",
       "channel": "diabell - Topic",
-      "views": 498,
+      "views": 509,
       "published": "2026-12-07"
     }
   ],
@@ -66,7 +66,7 @@ window.MIX_WORKS = {
       "id": "DzP0jXgOC4I",
       "title": "hololive production COUNTDOWN LIVE 2023▷2024 -hololive side-",
       "channel": "hololive ホロライブ - VTuber Group",
-      "views": 4800000,
+      "views": 4810000,
       "published": "2023-12-31"
     },
     {
@@ -80,7 +80,7 @@ window.MIX_WORKS = {
       "id": "wXeoRshiaco",
       "title": "【LIVE VIDEO】コドクアソビ/夢喰NEON@幕張メッセ幕張イベントホール",
       "channel": "放課後NEON【夢喰NEON】",
-      "views": 1180000,
+      "views": 1190000,
       "published": "2024-02-25"
     },
     {
