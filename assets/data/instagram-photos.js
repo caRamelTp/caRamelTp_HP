@@ -1,8 +1,20 @@
 // 自動生成ファイル（scripts/update-instagram.mjs）。手動編集しないでください。
 window.INSTAGRAM_PHOTOS = {
-  "updatedAt": "2027-01-01T05:41:33.777Z",
+  "updatedAt": "2027-01-01T14:38:06.648Z",
   "username": "carameltp_cam",
   "posts": [
+    {
+      "id": "18146039758537680",
+      "permalink": "https://www.instagram.com/p/DhpgQJqulI2/",
+      "caption": ".長野\n\n氷の羽根\n\n凍った水面の中で、羽根だけが浮かんで見えた。\n\nA feather in ice, Nagano\n\n────────\n\n#Z5II\nNIKKOR Z 24-70mm f/2.8 S II\n\n#nikoncreators\n#nikoncreators_2026lightandtexture\n#商品棚からの景色\n#冬の長野\n\nFollow @carameltp_cam",
+      "timestamp": "2027-01-01T11:00:14+0000",
+      "date": "2027-01-01",
+      "mediaType": "IMAGE",
+      "image": "assets/images/instagram/18146039758537680.jpg",
+      "images": [
+        "assets/images/instagram/18146039758537680.jpg"
+      ]
+    },
     {
       "id": "17994550767084199",
       "permalink": "https://www.instagram.com/p/Dhoe0ijO-h2/",
@@ -625,20 +637,6 @@ window.INSTAGRAM_PHOTOS = {
       "images": [
         "assets/images/instagram/18133227526606457.jpg",
         "assets/images/instagram/18133227526606457-2.jpg"
-      ]
-    },
-    {
-      "id": "17960942883039518",
-      "permalink": "https://www.instagram.com/p/DfXGdlqH5mz/",
-      "caption": ".丸の内\n\n銀の夜\n\nTokyo Station in silver\n\n────────\n\n#Z5II\nNIKKOR Z 24-70mm f/2.8 S II\nNIKKOR Z 70-200mm f/2.8 VR S\n\n#商品棚からの景色\n#nikoncreators\n#TokyoStation\n#夜景",
-      "timestamp": "2026-11-05T13:06:55+0000",
-      "date": "2026-11-05",
-      "mediaType": "CAROUSEL_ALBUM",
-      "image": "assets/images/instagram/17960942883039518.jpg",
-      "images": [
-        "assets/images/instagram/17960942883039518.jpg",
-        "assets/images/instagram/17960942883039518-2.jpg",
-        "assets/images/instagram/17960942883039518-3.jpg"
       ]
     }
   ]
