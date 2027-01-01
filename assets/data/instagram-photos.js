@@ -1,8 +1,20 @@
 // 自動生成ファイル（scripts/update-instagram.mjs）。手動編集しないでください。
 window.INSTAGRAM_PHOTOS = {
-  "updatedAt": "2026-12-29T23:11:17.286Z",
+  "updatedAt": "2027-01-01T05:41:33.777Z",
   "username": "carameltp_cam",
   "posts": [
+    {
+      "id": "17994550767084199",
+      "permalink": "https://www.instagram.com/p/Dhoe0ijO-h2/",
+      "caption": ".江ノ島\n\n新しい年の白\n\nA white peak for the new year, Enoshima\n\n────────\n\n#Z5II\nNIKKOR Z 24-70mm f/2.8 S II\n\n#商品棚からの景色\n#nikoncreators\n#mtfuji\n#happynewyear\n\nFollow @carameltp_cam",
+      "timestamp": "2027-01-01T00:12:10+0000",
+      "date": "2027-01-01",
+      "mediaType": "IMAGE",
+      "image": "assets/images/instagram/17994550767084199.jpg",
+      "images": [
+        "assets/images/instagram/17994550767084199.jpg"
+      ]
+    },
     {
       "id": "18013406555787123",
       "permalink": "https://www.instagram.com/p/DhigA1NOLnf/",
@@ -627,19 +639,6 @@ window.INSTAGRAM_PHOTOS = {
         "assets/images/instagram/17960942883039518.jpg",
         "assets/images/instagram/17960942883039518-2.jpg",
         "assets/images/instagram/17960942883039518-3.jpg"
-      ]
-    },
-    {
-      "id": "18088360154325419",
-      "permalink": "https://www.instagram.com/p/DfS4pP3gUBR/",
-      "caption": ".池袋 \n⁡\n佇む\n\n#Z5II\nNIKKOR Z 24-70mm f/2.8 S II\nNIKKOR Z 70-200mm f/2.8 VR S\n\n#商品棚からの景色 \n#nikoncreators\n #アベンジャーズ \n#AvengersDoomsday",
-      "timestamp": "2026-11-03T21:49:13+0000",
-      "date": "2026-11-03",
-      "mediaType": "CAROUSEL_ALBUM",
-      "image": "assets/images/instagram/18088360154325419.jpg",
-      "images": [
-        "assets/images/instagram/18088360154325419.jpg",
-        "assets/images/instagram/18088360154325419-2.jpg"
       ]
     }
   ]
