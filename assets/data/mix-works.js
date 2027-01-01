@@ -1,6 +1,6 @@
 // 自動生成ファイル（scripts/update-mix-works.mjs）。手動編集しないでください。
 window.MIX_WORKS = {
-  "updatedAt": "2026-12-31T23:09:58.326Z",
+  "updatedAt": "2027-01-01T23:15:43.594Z",
   "playlistId": "PLBazqsiSyyIzC6DXES-f0s0yifo024Qll",
   "total": 649,
   "recent": [
@@ -8,28 +8,28 @@ window.MIX_WORKS = {
       "id": "Fq7fmUuiJCA",
       "title": "ぽかぽかの星 / 晴乃なぎ【歌ってみた】",
       "channel": "Nagi Ch. 晴乃なぎ",
-      "views": 83,
+      "views": 88,
       "published": null
     },
     {
       "id": "usy5P7ri01o",
       "title": "ファイアダンス / てきてき×晴乃なぎ×ボナ×もやちゃん【歌ってみた】",
       "channel": "Nagi Ch. 晴乃なぎ",
-      "views": 215,
+      "views": 219,
       "published": "2026-12-15"
     },
     {
       "id": "j2aayEjjtxo",
       "title": "【歌ってみた】愛言葉Ⅲ【あいうえおと×猫丸らいな／プリズムドール】",
       "channel": "Oto Ch. あいうえおと、Raina Ch. 猫丸 らいな⚡️💛",
-      "views": 503,
+      "views": 504,
       "published": "2026-12-13"
     },
     {
       "id": "cD9G7VlYdSs",
       "title": "エバーアフター",
       "channel": "Ab7 Prince - Topic",
-      "views": 141,
+      "views": 143,
       "published": "2026-12-12"
     },
     {
@@ -43,21 +43,21 @@ window.MIX_WORKS = {
       "id": "weI-eGHgTJ0",
       "title": "VAMPY（ワンコーラス）　歌ってみた／望月える",
       "channel": "望月える",
-      "views": 140,
+      "views": 142,
       "published": "2026-12-11"
     },
     {
       "id": "LAbR8atoVno",
       "title": "ツキミソウ / 晴乃なぎ【歌ってみた】",
       "channel": "Nagi Ch. 晴乃なぎ",
-      "views": 217,
+      "views": 221,
       "published": "2026-12-08"
     },
     {
       "id": "N1sfBhxuaE4",
       "title": "サントフォリ",
       "channel": "diabell - Topic",
-      "views": 529,
+      "views": 536,
       "published": "2026-12-07"
     }
   ],
